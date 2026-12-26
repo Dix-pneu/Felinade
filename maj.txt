@@ -1,6 +1,6 @@
-version=38
-sha256=c1738faae05bc061999e82934fa7ee7b550ddc49a2d70375a2abb4b317c36794
-note=Le jeu a enfin un nom : Félinade !\n\nLes chats ont un nouveau corps en 3D, des moustaches et chacun son caractère. Six tailles au choix.\n\nIls jouent entre eux et comprennent ta souris : secoue-la, fais des ronds, double-clique, caresse longtemps.\n\nDans le Carnet : 36 succès, et ton amitié avec chacun. Plus tu t'occupes d'un chat, plus il s'attache. Si tu les délaisses, ils boudent.\n\nNouveau en boutique : le griffoir et le panier. Et quand une fenêtre n'est pas en plein écran, un chat peut grimper dessus.
+version=39
+sha256=269d11b43b97a6a8cbf8f6a2ce53bf7e767e8873f4ae763dddb5c29332da4586
+note=Le jeu prend son nom partout : Félinade, jusque sur sa page de téléchargement.\n\nRien ne change pour les chats ni pour ta partie.
 mot=
 motid=0
-signature=MLXCu4dXajsO4W/+Byde8NBZnwqPbIFOOIZvGhL4BKSX6D23MImX6u8jeFlsf69OAEB71RB2xY5b9O/fU5uO0z0TNXHGR2zzi1k82lZvNU8Jp60l4b0NYBs95Xz3PHUHJb58vca8sdjwrtnXcCmr9siOcBjCSZXmm9njxWSoLNtLQlV23xKRVnikAps6GqkrQYgz9TrDwp45eKSzAaznlT2S7aFaium8e9UIx3mY9ABn/IBMfcPpOzulKw/ksDOkVRpAFIZFiffvyf1I5bGDiTzq/8q81YwEL1ZNY33IyUZW0uRiMoKdjvi5w1A7PyEBExeNUXeJ+VaIpgp2z8SdIw==
+signature=A/6LTioded+SjMFqg5VtC4jc9Ypi4kwfc+icwQVGpBn0VV9ljpvQ+PvPjT1nsTexaorOW7YJpTLxvFVO/1CGPPK/qEPvEvut+OU8LNhZjaQwcL4bwcBGGcov1iEo1+wBs5nUg0nN/wvdxEo8qq7+5hD9+KVCAGdWMqoh49Fl0HOHvsownmvmPTTrNW8uBdmGwx84Sy1KOMEOq77v4kxAnAAtMMvxLsbXeK3ZqqpEIyqbdQbKxg2gsRWfGaguFCE0bW/7ZNBYbnPoBkvvBKF5dz5HkFbRM1jm0iB8VLNED+4IT/GYCYb7VTDMqWt+oQ4Oi+66Ob07F72GOS7AW0Hogg==
