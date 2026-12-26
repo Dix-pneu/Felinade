@@ -1,6 +1,6 @@
-version=21
-sha256=85208f35fbfe2d0ea932d5b58d8c89f4b740f524ea10fd50c09eb99371ff25cd
-note=Tu peux attraper les chats par la peau du cou : garde le clic sur un chat, puis tire.\nLes réglages ont été redessinés, tout est plus clair.
+version=38
+sha256=c1738faae05bc061999e82934fa7ee7b550ddc49a2d70375a2abb4b317c36794
+note=Le jeu a enfin un nom : Félinade !\n\nLes chats ont un nouveau corps en 3D, des moustaches et chacun son caractère. Six tailles au choix.\n\nIls jouent entre eux et comprennent ta souris : secoue-la, fais des ronds, double-clique, caresse longtemps.\n\nDans le Carnet : 36 succès, et ton amitié avec chacun. Plus tu t'occupes d'un chat, plus il s'attache. Si tu les délaisses, ils boudent.\n\nNouveau en boutique : le griffoir et le panier. Et quand une fenêtre n'est pas en plein écran, un chat peut grimper dessus.
 mot=
 motid=0
-signature=EB57KLq2AETE+kbRUXtWmXY69SoDYd1tyrZx4NxPN+WilQ5ZZwL9ZQK6CUS81ATI4r+SSTj8DiTARPh/jb6nCjmOrzfsBIbtV6eMul5FG/poJmATZksEnTqiOd0Rs6w0EuaPvc3dFfuOtcYiy7ik333k55Y7YJIRB80PEF4DQQyIfTh7398ArJ03qaLYOuWM85Nf6h9ZeuYO5VsThp9yvfBU87QuhbSKTPbP8+yz5YIc134zvBUH8vsdYPKx+VEmxLc9GeG6AgkdBWKFM+BTzvadvFtD0BE8wfIDUoUfP6L1ODZGk2GHAIjywiZ3PqGuHH0F53WxRwugYo9tx5tI9w==
+signature=MLXCu4dXajsO4W/+Byde8NBZnwqPbIFOOIZvGhL4BKSX6D23MImX6u8jeFlsf69OAEB71RB2xY5b9O/fU5uO0z0TNXHGR2zzi1k82lZvNU8Jp60l4b0NYBs95Xz3PHUHJb58vca8sdjwrtnXcCmr9siOcBjCSZXmm9njxWSoLNtLQlV23xKRVnikAps6GqkrQYgz9TrDwp45eKSzAaznlT2S7aFaium8e9UIx3mY9ABn/IBMfcPpOzulKw/ksDOkVRpAFIZFiffvyf1I5bGDiTzq/8q81YwEL1ZNY33IyUZW0uRiMoKdjvi5w1A7PyEBExeNUXeJ+VaIpgp2z8SdIw==
