@@ -1,6 +1,6 @@
-version=39
-sha256=269d11b43b97a6a8cbf8f6a2ce53bf7e767e8873f4ae763dddb5c29332da4586
-note=Le jeu prend son nom partout : Félinade, jusque sur sa page de téléchargement.\n\nRien ne change pour les chats ni pour ta partie.
+version=40
+sha256=bb58f95528c4315f2719da157ebf4112e14a8aa6487fc228fe6eddc7e01ec888
+note=Relier le courrier devient tout simple : plus besoin de fichier.\n\nCelui qui invite copie l'invitation et l'envoie par message. L'autre copie le message, et les chats le repèrent tout seuls.
 mot=
 motid=0
-signature=A/6LTioded+SjMFqg5VtC4jc9Ypi4kwfc+icwQVGpBn0VV9ljpvQ+PvPjT1nsTexaorOW7YJpTLxvFVO/1CGPPK/qEPvEvut+OU8LNhZjaQwcL4bwcBGGcov1iEo1+wBs5nUg0nN/wvdxEo8qq7+5hD9+KVCAGdWMqoh49Fl0HOHvsownmvmPTTrNW8uBdmGwx84Sy1KOMEOq77v4kxAnAAtMMvxLsbXeK3ZqqpEIyqbdQbKxg2gsRWfGaguFCE0bW/7ZNBYbnPoBkvvBKF5dz5HkFbRM1jm0iB8VLNED+4IT/GYCYb7VTDMqWt+oQ4Oi+66Ob07F72GOS7AW0Hogg==
+signature=G57qtpnQDQlLmO+4ujI2rCNKdP4j2N+h52dpYthegU2DwJwgIcQKbj4rS2owuE9JBVb5wh5ROV6NOfZT9YM8XHhvv5uzu4irehtFBVyQWx98SQY94qaHZP6W0VQqg6YzVVh2hzynvq03nfZ+VL5093pMYkNxC8ulJ0JLI3EALlyv4W8A5IytX0BA6Q0xoGx21ojNCUrspe4eFs3CCrFptBTbh5/Z4hEdIkEil9BnMHsS9y3Ydg8crRoOXmVrJXkmQO9alDH+fX0hfmon7n5u8P4zUm5jTBEeFB+rQ8aTdoWpJpmHayaqH7UWaZ3nwMnVxKH+sv/11+/PDhxbslB5qw==
