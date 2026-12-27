@@ -1,6 +1,6 @@
-version=45
-sha256=94e1c91080647a7d21980a10eeefcf7e7437a356944f65214384424d27297dbd
-note=Tout l'écran est à eux ! Ils grimpent sur tes fenêtres, s'y suspendent, et passent la tête au bord de l'écran.\n\nLance la pelote : ils la rapportent. Tire à la corde avec le plumeau ou le poisson. Laisse ta souris immobile en bas : l'un d'eux monte dessus.\n\nEt aussi : la météo de ta ville, des humeurs, et un jeu bien plus léger pour ton ordinateur.
+version=47
+sha256=d04875cdd60241ce95ba3a13989a5f6eb38a9b3d4b5363b447af1f6c4b1ba325
+note=Un câlin ! Clique sur « Un câlin » dans le panneau : un chat ira le porter à l'autre.\n\nRéponds aux lettres d'un clic : un cœur, un bisou ou un rire. Et note vos dates dans le Carnet, ils feront la fête ce jour-là.\n\nEt aussi : de nouvelles têtes pour Ocelot et Blue, un volume pour les sons, et ta partie peut se garder dans un fichier.
 mot=
 motid=0
-signature=RcAvA29YRrlsutk5Dk74XKh+fwlbgvU8gIVTaEUxoL7kC82i1hrpQjFzaNPa+FdrtyL9aTvlXQJk3qBLkKQwfIli0DcCSCVvc5D7hv0cyx3oktXq35+wrLIpfgmLubvXW6e1irwi/SpTFjrAhhBdwFRw9O6zTayUqrFc3Sbagm54xzrXuCaeDcna3y6/9lvOdBX1p1OiYHaALE2eFtZHkJVWQXcdzlSBebFEoh/F1mkqE5ZWWei5Ckun92rHgAKgLweumbzlJZRNxJrGd0zJMvZAX6cuxWdWVSZaflYKbATdIPhkC4DvnZQ5tubhZlmvXvz2jsmTGF5imgwXn8D0+Q==
+signature=e8bFZUZYQyjrQrOXuHItRmt59L4nL2+c+m6qhl75vKgq/AWlml3qaB7P1FeZVF3y0pY8XzLPl+soizbZ4MCtHPxpW2kr5otLgyGkp/oAwKAF8ztbC3W+Tzc3E7EFMMqcc9ApDmPdWGb/soKOPI5AmEtvTxYzZ4uxfHK+OxgHZa4RY4RRGNzg78uullqaiX2sQXmacRgJrzv2swC852ek6GFkTvNPzs0t+74CjfGdztwtPZInj+Gj0RTwwF8kbPYCbPTguVxjMv6RXnvkfECyDqQUbDB+Qj2r2mTHiCYYoDQjLeZHEiE3RsSIpKfQl7DcmHQ/ofzpeZMZIblgqz0aCg==
