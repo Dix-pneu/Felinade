@@ -1,6 +1,6 @@
-version=41
-sha256=2eb4eb9cc803a3e67930a942875c815defff5bafc121fc4742e6cfb72f4510a1
-note=Deux nouveaux jouets à la boutique : le plumeau et le poisson au fil. Ils pendent à ta souris, agite-les près des chats.\n\nLe ronron monte quand tu caresses longtemps. Ocelot a de plus grandes oreilles, comme en vrai. Et pour relier le courrier, un simple message copié suffit.
+version=42
+sha256=1edd7d175134b9f1cf2ec3b612ff965e07ffe6a8147c3d9ace3942fea7ecc716
+note=Deux nouveaux jouets à la boutique : le plumeau et le poisson au fil. Ils pendent à ta souris, agite-les près des chats.\n\nLe ronron monte quand tu caresses longtemps. Ocelot a de plus grandes oreilles, comme en vrai.\n\nCourrier : l'invitation se copie dans un message, et on peut y glisser un mot d'accueil.
 mot=
 motid=0
-signature=QWOwG83MsyNqLOFbUcxv/NJQCBCaUFq3UY0Xy6rkkfzNO+76a+XYaD3ACb9gaTsswSa3pbRFzgSqWLvsk9u8rWG5DbtqIGf/Hc0jaKvII7bWsl6ZuvaECg2qFXJUKxgjZ2uhV2K0wsXglgI1TE6+uF0qmV/wNIUoTk+HYWnG5jlx9viiLLbFBleO7tSIh9rJ9SbzMM1goV1mVOJk0FErrdLQTrkaHH2rPGtE1cyC2t8bTlKQpQPjmfg8LXvp7/M2IvGdFej9SFqRn7ixVYyN0s0oDwhgslYwR86cAYtWn/VfrmmfNvDjo2zcTQnjKPCfXO8v0mX6xxr9Z+Gv75lbRg==
+signature=IQDsUpeNiQXgGXYeNtgQCrkeScdZ08+b5HgfXsHdb/Pnym+LfCwYGkybo2ZJuohqxEY7Ao57j7x31sTY9oF9Cly1XqDpvaIW/mxzsrsXtLMci04ZL/wCWyJT1HiwtwyFnws7M4KCIfa5BYbJG+XIkgGq06I0VUS9FkZOtqUtM58jjT/zYdYMavf6fAlx2bLCa/LtW+PswUXZlSjnAN8+ev4PhSyGzgLi/odW6ID+3FBYDWRSJjhLqSkZDy7WNf3AiGwcCH9+/ZJ8/2E0Kw8cT+P1impFGmJglT0wpaX6AB1WKdbyNmqPqwLUNp6oCl2toKGMGc4nBhCJdxbnQ1uv6w==
