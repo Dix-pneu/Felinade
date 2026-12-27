@@ -1,6 +1,6 @@
-version=40
-sha256=bb58f95528c4315f2719da157ebf4112e14a8aa6487fc228fe6eddc7e01ec888
-note=Relier le courrier devient tout simple : plus besoin de fichier.\n\nCelui qui invite copie l'invitation et l'envoie par message. L'autre copie le message, et les chats le repèrent tout seuls.
+version=41
+sha256=2eb4eb9cc803a3e67930a942875c815defff5bafc121fc4742e6cfb72f4510a1
+note=Deux nouveaux jouets à la boutique : le plumeau et le poisson au fil. Ils pendent à ta souris, agite-les près des chats.\n\nLe ronron monte quand tu caresses longtemps. Ocelot a de plus grandes oreilles, comme en vrai. Et pour relier le courrier, un simple message copié suffit.
 mot=
 motid=0
-signature=G57qtpnQDQlLmO+4ujI2rCNKdP4j2N+h52dpYthegU2DwJwgIcQKbj4rS2owuE9JBVb5wh5ROV6NOfZT9YM8XHhvv5uzu4irehtFBVyQWx98SQY94qaHZP6W0VQqg6YzVVh2hzynvq03nfZ+VL5093pMYkNxC8ulJ0JLI3EALlyv4W8A5IytX0BA6Q0xoGx21ojNCUrspe4eFs3CCrFptBTbh5/Z4hEdIkEil9BnMHsS9y3Ydg8crRoOXmVrJXkmQO9alDH+fX0hfmon7n5u8P4zUm5jTBEeFB+rQ8aTdoWpJpmHayaqH7UWaZ3nwMnVxKH+sv/11+/PDhxbslB5qw==
+signature=QWOwG83MsyNqLOFbUcxv/NJQCBCaUFq3UY0Xy6rkkfzNO+76a+XYaD3ACb9gaTsswSa3pbRFzgSqWLvsk9u8rWG5DbtqIGf/Hc0jaKvII7bWsl6ZuvaECg2qFXJUKxgjZ2uhV2K0wsXglgI1TE6+uF0qmV/wNIUoTk+HYWnG5jlx9viiLLbFBleO7tSIh9rJ9SbzMM1goV1mVOJk0FErrdLQTrkaHH2rPGtE1cyC2t8bTlKQpQPjmfg8LXvp7/M2IvGdFej9SFqRn7ixVYyN0s0oDwhgslYwR86cAYtWn/VfrmmfNvDjo2zcTQnjKPCfXO8v0mX6xxr9Z+Gv75lbRg==
