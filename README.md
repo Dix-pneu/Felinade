@@ -2,7 +2,7 @@
 
 ![Chani, Ocelot et Blue](apercu.png)
 
-Trois chats qui vivent sur ta barre des tâches Windows : ils jouent ensemble, dorment, réclament des caresses et suivent ta souris.
+Quatre chats qui vivent sur ta barre des tâches Windows : ils jouent ensemble, dorment, réclament des caresses et suivent ta souris.
 
 ## Installer
 
@@ -19,5 +19,6 @@ Les mises à jour arrivent ensuite toutes seules.
 - **Ouvrir le menu** : relance le programme.
 - Gagne des **pesecats** en t'occupant d'eux, et dépense-les à la boutique : jouets, tenues, mini-jeux.
 - **La chatterie** : installe deux chats dans un panier, des petits naissent deux heures plus tard. Garde-les, fais-les adopter, et accueille les chats errants.
+- **Ranger un chat** : dans la chatterie, clique sur sa fiche puis « Ranger au chenil ». Il revient quand tu veux.
 
 Windows 10 ou 11.
