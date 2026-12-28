@@ -1,6 +1,6 @@
-version=66
-sha256=f24e0096f406b6bd6496868fe318e038ccfec8ffcd8417bc358ae62a15fd3445
-note=Un jeu pour tout le monde : à la première ouverture, tu choisis ton prénom et tes deux chats, tout prêts, au hasard ou créés de A à Z.\n\nLe courrier arrive tout de suite : fini l'attente.\n\nRelier deux PC est devenu simple : un code de dix signes à donner, valable dix minutes. Réglages, Le programme, Notre courrier.\n\nVotre lien actuel continue sans rien faire.
+version=69
+sha256=757937586d2a0e5e26cacf1551dc2272ad9d50a22192443eacbc71f64a091871
+note=Créer un chat : un nouvel onglet « Petits plus ». Poil court, mi-long ou long, œil voilé, crocs qui dépassent, oreille entaillée, cicatrice, queue basse, médaillon, chaussettes plus hautes, bajoues, museau et hauteur sur pattes. Il y a aussi deux nouveaux regards (Billes et Tombants) et « Sans queue ».\n\nIl peut aussi lui manquer un œil ou une patte : il marche, court et joue très bien comme ça.\n\nTa partie te suit sur tous tes PC : Réglages, Le programme, Ma partie. Pense à noter ton code de secours.
 mot=
 motid=0
-signature=LapGpsbWB5RDZLDeVzRVCQQ8DpCfkVlrL4j9mn5hiYgeEHNGXh0qu/QeRGV0JBJICbTi+1AeOnU/CCvLMZOSHDPu5hPXsvXAOjzvtLsJoPLHSJiHevJT1hc562pI/b09BFn/nxA0uaunTMA8BvaF4ZkZrSIhTfRpR+/xYZGOYRJN3GyHYOCs11IqjO8aewn950bps5DGuRe6y4CXlatmUSxIZi6XvXe6QzEKBpqfxeWI4n0oubbV4GBgo6M275s/XntE47jJVL64V3S+rOQPc14L0/NPBoQoULZbc9pUje8vg9Vypc4yN1voXF/togKOVuCI+OEekh5LPIA9z1qPpg==
+signature=d+LCGy8vUkh+eFj3bH7Z6EW8uMy8Tn/uBS7rfSIq8wqDvzrVje0C+Q8HWJ7FStWhmcIoIGfScABm/S11V37tJPzreAZuBpzUfZhNqaza7fkHX+N7ls3d4CddvXoSYmUjI5QCfqGnaFIHd2lWaYsEca8j2GGFot1It5tgf4VqxLPpIfxUZZ7geuaPZO2YDdoKYukGEIkRaFuk6O8TWSRwrfpKLwP/kafwljXToVIkZPCXPCiJaf91BagVzjzLeNkc7riFtOtI4g14FJ1o8szWBMWBZdEVL3cc2K0qV06rHiatkOFcXaEXWIYMzIRNYMuxKNClqfTe+6J5l4gE/KWL/Q==
