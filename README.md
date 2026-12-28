@@ -17,6 +17,7 @@ Les mises à jour arrivent ensuite toutes seules.
 - **Caresser** : passe la souris sur un chat.
 - **Attraper** : garde le clic, puis tire.
 - **Ouvrir le menu** : relance le programme.
-- Gagne des **pésétasses** en t'occupant d'eux, et dépense-les à la boutique : jouets, tenues, mini-jeux.
+- Gagne des **pesecats** en t'occupant d'eux, et dépense-les à la boutique : jouets, tenues, mini-jeux.
+- **La chatterie** : installe deux chats dans un panier, des petits naissent deux heures plus tard. Garde-les, fais-les adopter, et accueille les chats errants.
 
 Windows 10 ou 11.
