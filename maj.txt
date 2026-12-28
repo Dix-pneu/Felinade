@@ -1,6 +1,6 @@
-version=55
-sha256=e63bed76e1864604447af28de89a634cef3f45659ea175e976bc1c1058ab693d
-note=La chatterie est ouverte ! Une vraie petite maison : installe deux chats dans un panier, et deux heures plus tard des petits naissent, avec les traits de leurs parents et parfois une mutation.\n\nGarde-les, fais-les adopter, confie-les au refuge ou offre-les à l'autre PC. Des chats errants passent aussi à la porte.\n\nEt les pésétasses s'appellent maintenant les pesecats.
+version=62
+sha256=6fd90c11b5cfa5ea8c22e7cde6ed6d02aedcd5e04aefe96b2dc0281dfebc3609
+note=Un quatrième chat arrive : Bouse, à poil long, avec sa collerette et son air blasé. Elle vit sur la barre avec les autres et a sa fiche à la chatterie.\n\nLe stade ouvre à la chatterie : cinq petits jeux pour entraîner ton chat, des courses sur ta barre des tâches, un défi entre vos deux PC et un concours de beauté par jour.\n\nOn peut maintenant ranger Chani, Ocelot, Blue et Bouse au chenil, puis les ressortir, depuis leur fiche.\n\nL'atelier où l'on crée un chat est refait dans le style de la chatterie. Et il y a une collerette de vétérinaire : tant qu'un chat la porte, il ne se gratte plus.\n\nLes prix ont changé, mais ce que tu as acheté reste à toi.
 mot=
 motid=0
-signature=EYWsAmK/GltR34GMcqMmF89KIpl3RZsimyuXsUfREm8eAKMIokPZtmqRTKnAwiwcqvcpy6chhsDUFl+S1dHv5/QIXIQvmrUhsaEqfwcSROM2qcIwaeC9QxltSSjaekmC2VWmLXIKn1g3LpBrdr8uU70/7upsKR7C0UDaS+VmtBaoShJWaXaUPOtJM/FOKOK+ce1vfS9u3x97FKyfEyW5CvXWLE51Rd6XAhmZES/RevD3JH25RXgRpU3140FSo3DVOzQSpHxN9a5aZQZPalN86A62APLaCyQo0HP5iw3LT6tm5eGoFZBWy5QYcZMPvtk5n7iOxWlzgu4RRQgl7FjunQ==
+signature=R+3h9tYrIPffdNbPyXW8Uuw7jUoF7/iUOlwfWEzDd1o814y2uhyRuwW0/eKJfIOkL6VAZN7G6XDC05H7SKa5xfcmlGK+dEW6Kh3JTmBqq9meT7chosNKLv6WGavMS0q1LQ3suScHYT5JVpy7HoCDuroKWBSzw5fw3gFGt2JVZ9UeYQp64dJbYD9DHjRDtL3ORgimAEliMuq0Fq7OZCf82CPuaLWBiuTUPICeOZBsuHCSXiwlTopVgQ+xSmOSDyYzAHtZwqa6HbPJzjGLx2OirLgVjS11ZqQVpcWSdl5mKICwy2FJGjbCtlA5jqN3wQkb2eu10MS+L1dUbvUE4OeSkg==
