@@ -1,6 +1,6 @@
-version=47
-sha256=d04875cdd60241ce95ba3a13989a5f6eb38a9b3d4b5363b447af1f6c4b1ba325
-note=Un câlin ! Clique sur « Un câlin » dans le panneau : un chat ira le porter à l'autre.\n\nRéponds aux lettres d'un clic : un cœur, un bisou ou un rire. Et note vos dates dans le Carnet, ils feront la fête ce jour-là.\n\nEt aussi : de nouvelles têtes pour Ocelot et Blue, un volume pour les sons, et ta partie peut se garder dans un fichier.
+version=55
+sha256=e63bed76e1864604447af28de89a634cef3f45659ea175e976bc1c1058ab693d
+note=La chatterie est ouverte ! Une vraie petite maison : installe deux chats dans un panier, et deux heures plus tard des petits naissent, avec les traits de leurs parents et parfois une mutation.\n\nGarde-les, fais-les adopter, confie-les au refuge ou offre-les à l'autre PC. Des chats errants passent aussi à la porte.\n\nEt les pésétasses s'appellent maintenant les pesecats.
 mot=
 motid=0
-signature=e8bFZUZYQyjrQrOXuHItRmt59L4nL2+c+m6qhl75vKgq/AWlml3qaB7P1FeZVF3y0pY8XzLPl+soizbZ4MCtHPxpW2kr5otLgyGkp/oAwKAF8ztbC3W+Tzc3E7EFMMqcc9ApDmPdWGb/soKOPI5AmEtvTxYzZ4uxfHK+OxgHZa4RY4RRGNzg78uullqaiX2sQXmacRgJrzv2swC852ek6GFkTvNPzs0t+74CjfGdztwtPZInj+Gj0RTwwF8kbPYCbPTguVxjMv6RXnvkfECyDqQUbDB+Qj2r2mTHiCYYoDQjLeZHEiE3RsSIpKfQl7DcmHQ/ofzpeZMZIblgqz0aCg==
+signature=EYWsAmK/GltR34GMcqMmF89KIpl3RZsimyuXsUfREm8eAKMIokPZtmqRTKnAwiwcqvcpy6chhsDUFl+S1dHv5/QIXIQvmrUhsaEqfwcSROM2qcIwaeC9QxltSSjaekmC2VWmLXIKn1g3LpBrdr8uU70/7upsKR7C0UDaS+VmtBaoShJWaXaUPOtJM/FOKOK+ce1vfS9u3x97FKyfEyW5CvXWLE51Rd6XAhmZES/RevD3JH25RXgRpU3140FSo3DVOzQSpHxN9a5aZQZPalN86A62APLaCyQo0HP5iw3LT6tm5eGoFZBWy5QYcZMPvtk5n7iOxWlzgu4RRQgl7FjunQ==
