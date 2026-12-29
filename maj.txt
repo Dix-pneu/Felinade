@@ -1,6 +1,6 @@
-version=79
-sha256=eb57353af059ae29a98a59197f1437a233a11527bd200db20dbba2e1741dd96d
-note=Les accessoires ne rentrent plus dans les chats : chapeaux, casquette, couronne, lunettes et cape sont bien posés, avec un contour net.\n\nSur les chats à poil long, le nœud, le collier et le bandana passent par-dessus la fourrure.
+version=80
+sha256=d7dc1d128b5ce4700afa1527594f2960ab5a405bf7a5a02fcb7ebb396fe9f0c0
+note=Un nouvel aquarium : château, plantes, bulles, et trois poissons qui nagent pour de bon. Les chats les suivent des yeux, et un coup de patte sur la vitre les fait filer.\n\nLe coussin, l'arbre à chat, la fontaine, le griffoir, le robot et le sac à dos ont aussi été redessinés.
 mot=
 motid=0
-signature=CLR3y5AwTLYqPxGRCG03rGlbPzMHxrLtBuZTzKY5J/Rz2CK9xOdj7pn25XiJd2ZBecQG0T9YNJelT1gFLncCtH71yRcinGsASok/JCE2OXki8nscySzRVoMsYur36bBKkGKc4qCooE3v6kiLVg6RmJtkhJ/12AdiRFbcQ9Ph43XTXsaoJVSzCP7aZzXOlg2JXmPUiqhBC3JS1x+ZMlGVUNHlHAsj+qi4gbVLfjVqbVg2hJc7idDlvfum5xPTFkj/ZbHZh0+qzn8sjKhOQRmflvGq0RUbw6+B9ap3nNCMIzHDdH3wshgQgm/ZONMZtjpCtxIZEWbL4FWs5fokHFU/YQ==
+signature=a/GWmbnUzqbwDZKIkbwlDIEgS2nsi4Mz3A+U8uEwBG/sFHVI7nSybBiBM1gry02V1jTd6FaFsQuSld+eLnx2BZrQzR1mrd9PK2815ZRN5Z+mDImC39XfnrPlJryc43id1jNGs7dY//CFcUmHi5MAcmQsj9uGyx0ctBC1NWO4/Nqib0PUVz0ZCHeFZa5SDZGY6DJS2LAD9rXTF6AmMyw+CCo99s74Gj6diWkiKSB0Vh8Hzer3HKGkCmSfxgYAC8ilnuyMcoaMAVw1KPsvlt7YGS12jlfIJnR4IpvVA2nInfOQnBJDVp8c0DIUVzaUQk+Eplvxj9A8GEQZlFBqlFVtww==
