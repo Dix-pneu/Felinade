@@ -1,4 +1,4 @@
-<p align="center"><img src="images/titre.jpg" alt="Félinade : Ocelot, Chani, Biscuit, Blue et Bouse assis sur la barre des tâches" width="100%"></p>
+<p align="center"><img src="images/titre.jpg" alt="Félinade : Ocelot, Chani, Mochi, Blue et Bouse assis sur la barre des tâches" width="100%"></p>
 
 <p align="center"><b>Des chats qui vivent sur ta barre des tâches Windows.</b><br>Ils jouent ensemble, dorment, réclament des caresses et suivent ta souris.</p>
 
@@ -8,7 +8,7 @@
 
 Couleur, motifs, yeux, oreilles, queue, carrure, tenue, caractère : tu règles tout, ou tu cliques sur **Au hasard**. Puis il arrive sur ta barre et vit avec les autres.
 
-<p align="center"><img src="images/creation.gif" alt="L'écran de création : un chat passe du gris au roux tigré, puis reçoit un chapeau de sorcier" width="820"></p>
+<p align="center"><img src="images/creation.gif" alt="L'écran de création : un chat gris devient un siamois crème, puis reçoit un bandana rouge" width="820"></p>
 
 <p align="center"><img src="images/t-jouer.png" alt="Joue avec eux" height="64"></p>
 
