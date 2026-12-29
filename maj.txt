@@ -1,6 +1,6 @@
-version=77
-sha256=43851d325a1c4d681ba87ff802847386648f604abcedd0ad3c2e857c9ef722d9
-note=Nouveau jeu : le tarot des chats ! Dans Jouer, à côté du stade.\n\nCinq cartes chacun. Garde les bonnes, change les autres : la plus belle main fait perdre des vies à l'autre.\n\nTu te sens fort ? Sors les griffes : la manche compte double, pour toi comme pour lui.\n\nOcelot, Blue, Bouse et Chani t'attendent autour du tapis. Regarde bien combien de cartes ils changent…
+version=78
+sha256=7335e0174678850bf624bfc8cca184cbdc9e48d98d6c7199553fc753abb33735
+note=Le tarot des chats est plus clair : à la fin de la partie, tu vois combien de chats tu as battus et combien de Pesecats tu gagnes.\n\nTu peux aussi t'arrêter en route : tu gardes ce que tu as gagné.\n\nCorrigé : fermer un jeu n'en relance plus un autre par accident.
 mot=
 motid=0
-signature=bi4iZXzUrGEL+cUYgBnzVRExWWI9NpsY7+gP4NOumvSVWlTnxcPegc7w7EF1iyvZrW3L7w7MX0cGnIu/pfL81yzxo3rRyokKh7QWMYUOQ5v8ApejJT58NBz0nW/cAFZAG0OAzRinwD1Vda6qec5h+QnE2E9OXEWjxfNrSRiqvRtqS2PTV8wtEsbw+Npp1/gaZYw+QPWpKy2WRqTQu/ELwj/jBYnPvLUdVYCwU7Nw6nuKZvpD1EEfF6OX5nkvaUVyljgTJk4+JJSyqND2BbAa2xt8qbqvGhyOyjaS2zTaafOCgU7+DTbPDuByBPQ/BWfTwu5OjqOFaL6Sk/kVA2VBsA==
+signature=eSN5GgrVS84sVaj6wR5Y09CensworYDYWhcuGHIz6gXcibWN3/Jew1K52vveu0jCuNzPeMcfZgCKieMzGK4pEJkXJeQHbwcDKG2kEsuEMINNKnWvyk/2CBHlmZ7lMnLD88OltFlMLFsFt0CUiGOf7LhAbDmro3LDK5hjEj9+3P7MgjwujxqIUUitfXQKu3N9FuezddNVTTx3aeNvfK0ddq4TTabz2fiUp7mPNF5b3wUsxATP0298dF1q17nta4DrjlmE6UQTyrp0aEybGMprQF+1n/Z344VjJj1m8akkc43tAD/30PXuc/pQqAC8VTweALCJ/rZKr6KQQxeeU5C4vQ==
