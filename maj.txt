@@ -1,6 +1,6 @@
-version=72
-sha256=1354cb0c92a8635f5a753d8a4f590fa367c9ccf3c33f258bfb897e570d48548c
-note=Corrigé : un chat pouvait perdre sa tête quand il venait te voir taper au clavier.\n\nTous les chats font tout : arbre, carton, panier, robot, souris, pelote, corde, escalade des fenêtres... Blue, Bouse et les chatons compris, seuls ou à deux.\n\nLes chatons portent aussi tes lettres.\n\nLes scènes continuent même quand Chani ou Ocelot est au chenil.
+version=73
+sha256=9351b738ad9d292c14fcfeee265b8230e49c59e2ae324c1c81fdbd15d95cfe9a
+note=Les jeux ont été refaits : des médailles à gagner, des séries qui multiplient les points, et un bouton Rejouer.\n\nNouveau jeu, Saute-souris : elles foncent sur la barre, clique pour sauter !\n\nPluie de sardines a ses concombres et son averse. Les cartons font des feintes. Jongle récompense les sauvetages de justesse.\n\nCorrigé : le trait en travers des pattes a disparu, et les chats ne pédalent plus sur le robot.
 mot=
 motid=0
-signature=VWVJSBjZkXeuxjx+KZ3uXKD12mrgNRZvHqRf8E7TAoEO+BDt54ZEZa0QOhlyLOclaIA160bM6S73/7AosEwdVva8d3eHqacUFv3oTWIM2D5kBWsGkTzERaHSz1ZsVuhBuclCQRVfwe2lMdgmqqbm3znQ1eYazY6nlpK2loGcEuzwcRcyLSv8wpGaXdPeE4yCxTZeO1iq1EsTvIC6f4m6B6mgOyIkNBDoqZ65S9iE8FVN8w24A5x36QLdouulLmFCoDOA/f9Ud6oq7npiCHOmYFXnUeLMPc7QrTKwoLVuBPyO9ZaTTpLokJr1RbonntDwCZHqScHl/IsFmENLaookag==
+signature=eD7g08yEx2Z2agKS3+ANRIhmPG1umZKXiHoVovU0zYixvYvbhaIIvqHoVnRUX9qzebZIwW6YBCjD4fRK7UzD6ZgobPflfviZqLNcIXU01hVx1CXL3lyLURPd6MQOwtUVJcatAWmKxIzzN+TZsrKkFse5LTec54SY3U9cUjEYVr5DFTHNODZ5ZXw1dEU8H5qy05br6UPbx44e8FSQWsXVzieZ8kloQdWKjB3jv80ygbWUXjmu9kZeoOwOShTtUfvTV15FHFSAT7wSFfmSYfj7Nu11Zz8S93kbxo4VBwXch1Lgd1bLs0tDWC0IBv7iERalf51thepQlDQp2vtFm3pzOg==
