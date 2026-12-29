@@ -1,6 +1,6 @@
-version=69
-sha256=757937586d2a0e5e26cacf1551dc2272ad9d50a22192443eacbc71f64a091871
-note=Créer un chat : un nouvel onglet « Petits plus ». Poil court, mi-long ou long, œil voilé, crocs qui dépassent, oreille entaillée, cicatrice, queue basse, médaillon, chaussettes plus hautes, bajoues, museau et hauteur sur pattes. Il y a aussi deux nouveaux regards (Billes et Tombants) et « Sans queue ».\n\nIl peut aussi lui manquer un œil ou une patte : il marche, court et joue très bien comme ça.\n\nTa partie te suit sur tous tes PC : Réglages, Le programme, Ma partie. Pense à noter ton code de secours.
+version=71
+sha256=81a90ef3f2dffef1c0af3cf637d6f2566d349ae170fc1c26ec64689c554ac927
+note=Bouse a sa jauge d'amitié, porte tes lettres et vit des petites scènes avec les autres : toilette, massage, jeu du chat, câlin.\n\nMini-jeux : choisis les deux chats qui jouent, chatons compris.\n\nChatterie : l'album compte 14 petits traits de plus et dit où les trouver, les adoptions te conseillent un couple, et une chatterie toute neuve a déjà un chat à la porte.\n\nTous les chats bougent plus en douceur.
 mot=
 motid=0
-signature=d+LCGy8vUkh+eFj3bH7Z6EW8uMy8Tn/uBS7rfSIq8wqDvzrVje0C+Q8HWJ7FStWhmcIoIGfScABm/S11V37tJPzreAZuBpzUfZhNqaza7fkHX+N7ls3d4CddvXoSYmUjI5QCfqGnaFIHd2lWaYsEca8j2GGFot1It5tgf4VqxLPpIfxUZZ7geuaPZO2YDdoKYukGEIkRaFuk6O8TWSRwrfpKLwP/kafwljXToVIkZPCXPCiJaf91BagVzjzLeNkc7riFtOtI4g14FJ1o8szWBMWBZdEVL3cc2K0qV06rHiatkOFcXaEXWIYMzIRNYMuxKNClqfTe+6J5l4gE/KWL/Q==
+signature=IPBap7B6DYjGMzH65Xas0/3wxWqWyO4ZffjzSfRCP81ZauF18Zw0B+Ig9WAFSEZ7V60+pFPB0fKToCbXRQe2lNxsBErRLOExMtL+oemzmQgp16jizP0l+3x7E2NWNzXN8S2Emwdw+Yl6pjIXsKBhi0YfZvYdR2j3e6N4uxZT/IIIYslv2fuZFOcJew/AmAZpx5VGq2PMgyBq2vzH5AJMud/EFZoulatPrCxcU8jSt3ofJdQ0PXyKbyVOutr+WBqHt9HlwCJhZVWBS5JGjQuJQUD+13gj9cYwDp5qgSV0BwJIhjN3MIQng+F8oKyh/Pg0JgcO+YjiXMMhZzik8m4ZiA==
