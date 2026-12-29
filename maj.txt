@@ -1,6 +1,6 @@
-version=78
-sha256=7335e0174678850bf624bfc8cca184cbdc9e48d98d6c7199553fc753abb33735
-note=Le tarot des chats est plus clair : à la fin de la partie, tu vois combien de chats tu as battus et combien de Pesecats tu gagnes.\n\nTu peux aussi t'arrêter en route : tu gardes ce que tu as gagné.\n\nCorrigé : fermer un jeu n'en relance plus un autre par accident.
+version=79
+sha256=eb57353af059ae29a98a59197f1437a233a11527bd200db20dbba2e1741dd96d
+note=Les accessoires ne rentrent plus dans les chats : chapeaux, casquette, couronne, lunettes et cape sont bien posés, avec un contour net.\n\nSur les chats à poil long, le nœud, le collier et le bandana passent par-dessus la fourrure.
 mot=
 motid=0
-signature=eSN5GgrVS84sVaj6wR5Y09CensworYDYWhcuGHIz6gXcibWN3/Jew1K52vveu0jCuNzPeMcfZgCKieMzGK4pEJkXJeQHbwcDKG2kEsuEMINNKnWvyk/2CBHlmZ7lMnLD88OltFlMLFsFt0CUiGOf7LhAbDmro3LDK5hjEj9+3P7MgjwujxqIUUitfXQKu3N9FuezddNVTTx3aeNvfK0ddq4TTabz2fiUp7mPNF5b3wUsxATP0298dF1q17nta4DrjlmE6UQTyrp0aEybGMprQF+1n/Z344VjJj1m8akkc43tAD/30PXuc/pQqAC8VTweALCJ/rZKr6KQQxeeU5C4vQ==
+signature=CLR3y5AwTLYqPxGRCG03rGlbPzMHxrLtBuZTzKY5J/Rz2CK9xOdj7pn25XiJd2ZBecQG0T9YNJelT1gFLncCtH71yRcinGsASok/JCE2OXki8nscySzRVoMsYur36bBKkGKc4qCooE3v6kiLVg6RmJtkhJ/12AdiRFbcQ9Ph43XTXsaoJVSzCP7aZzXOlg2JXmPUiqhBC3JS1x+ZMlGVUNHlHAsj+qi4gbVLfjVqbVg2hJc7idDlvfum5xPTFkj/ZbHZh0+qzn8sjKhOQRmflvGq0RUbw6+B9ap3nNCMIzHDdH3wshgQgm/ZONMZtjpCtxIZEWbL4FWs5fokHFU/YQ==
