@@ -1,6 +1,6 @@
-version=71
-sha256=81a90ef3f2dffef1c0af3cf637d6f2566d349ae170fc1c26ec64689c554ac927
-note=Bouse a sa jauge d'amitié, porte tes lettres et vit des petites scènes avec les autres : toilette, massage, jeu du chat, câlin.\n\nMini-jeux : choisis les deux chats qui jouent, chatons compris.\n\nChatterie : l'album compte 14 petits traits de plus et dit où les trouver, les adoptions te conseillent un couple, et une chatterie toute neuve a déjà un chat à la porte.\n\nTous les chats bougent plus en douceur.
+version=72
+sha256=1354cb0c92a8635f5a753d8a4f590fa367c9ccf3c33f258bfb897e570d48548c
+note=Corrigé : un chat pouvait perdre sa tête quand il venait te voir taper au clavier.\n\nTous les chats font tout : arbre, carton, panier, robot, souris, pelote, corde, escalade des fenêtres... Blue, Bouse et les chatons compris, seuls ou à deux.\n\nLes chatons portent aussi tes lettres.\n\nLes scènes continuent même quand Chani ou Ocelot est au chenil.
 mot=
 motid=0
-signature=IPBap7B6DYjGMzH65Xas0/3wxWqWyO4ZffjzSfRCP81ZauF18Zw0B+Ig9WAFSEZ7V60+pFPB0fKToCbXRQe2lNxsBErRLOExMtL+oemzmQgp16jizP0l+3x7E2NWNzXN8S2Emwdw+Yl6pjIXsKBhi0YfZvYdR2j3e6N4uxZT/IIIYslv2fuZFOcJew/AmAZpx5VGq2PMgyBq2vzH5AJMud/EFZoulatPrCxcU8jSt3ofJdQ0PXyKbyVOutr+WBqHt9HlwCJhZVWBS5JGjQuJQUD+13gj9cYwDp5qgSV0BwJIhjN3MIQng+F8oKyh/Pg0JgcO+YjiXMMhZzik8m4ZiA==
+signature=VWVJSBjZkXeuxjx+KZ3uXKD12mrgNRZvHqRf8E7TAoEO+BDt54ZEZa0QOhlyLOclaIA160bM6S73/7AosEwdVva8d3eHqacUFv3oTWIM2D5kBWsGkTzERaHSz1ZsVuhBuclCQRVfwe2lMdgmqqbm3znQ1eYazY6nlpK2loGcEuzwcRcyLSv8wpGaXdPeE4yCxTZeO1iq1EsTvIC6f4m6B6mgOyIkNBDoqZ65S9iE8FVN8w24A5x36QLdouulLmFCoDOA/f9Ud6oq7npiCHOmYFXnUeLMPc7QrTKwoLVuBPyO9ZaTTpLokJr1RbonntDwCZHqScHl/IsFmENLaookag==
