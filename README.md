@@ -17,7 +17,7 @@ Les mises à jour arrivent ensuite toutes seules.
 - **Caresser** : passe la souris sur un chat.
 - **Attraper** : garde le clic, puis tire.
 - **Ouvrir le menu** : relance le programme.
-- Gagne des **pesecats** en t'occupant d'eux, et dépense-les à la boutique : jouets, tenues, mini-jeux.
+- Gagne des **Pesecats** en t'occupant d'eux, et dépense-les à la boutique : jouets, tenues, mini-jeux.
 - **La chatterie** : installe deux chats dans un panier, des petits naissent deux heures plus tard. Garde-les, fais-les adopter, et accueille les chats errants.
 - **Ranger un chat** : dans la chatterie, clique sur sa fiche puis « Ranger au chenil ». Il revient quand tu veux.
 
