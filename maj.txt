@@ -1,6 +1,6 @@
-version=75
-sha256=7a4af80b1187298f35bb97921e8e66ab1ae83dd509b7718e3902a5f7c2782993
-note=Un menu tout neuf, rangé par ce que tu viens y faire : Chats, Jouer, Affaires, Courrier et Carnet, en bas. Les réglages sont derrière la roue dentée.\n\nClique sur un chat pour ouvrir sa page : votre amitié, sa tenue, sa garde-robe.\n\nLes tours à leur demander sont classés, et les touches s'enfoncent quand tu appuies.\n\nEt les Pesecats ont enfin leur majuscule.
+version=77
+sha256=43851d325a1c4d681ba87ff802847386648f604abcedd0ad3c2e857c9ef722d9
+note=Nouveau jeu : le tarot des chats ! Dans Jouer, à côté du stade.\n\nCinq cartes chacun. Garde les bonnes, change les autres : la plus belle main fait perdre des vies à l'autre.\n\nTu te sens fort ? Sors les griffes : la manche compte double, pour toi comme pour lui.\n\nOcelot, Blue, Bouse et Chani t'attendent autour du tapis. Regarde bien combien de cartes ils changent…
 mot=
 motid=0
-signature=TotZAxw60RFimi2leYdtaVGgGSTKGMUDMU9GXF/GY9oGEFN0O2N1Q2ElC8lXiVJDdtQTmSobySNTaSHkwT5TCb6qjY+MFwv/Cq8tOC1x4D2THUjVT1OGk8RoB6nVnbzr64urzSrKeKx9++27qKma9fJD3zT8HuDF76ZWsN+Yj5a1rzKcPlmh657ki+6vIUEda3C8ertY6Z5mXS0scSU52QQ0WoY6TSLGwm55u5dlhYFIBBtcORlMkKhgU6lnvRJy+OS88Jb5mhY7h3UAR3L93SjZ/xssxhAAoZtDqA5uYWh/XUMKjNbOWoQI5LIL1sI9t9my0segppeyzHQIfjkYug==
+signature=bi4iZXzUrGEL+cUYgBnzVRExWWI9NpsY7+gP4NOumvSVWlTnxcPegc7w7EF1iyvZrW3L7w7MX0cGnIu/pfL81yzxo3rRyokKh7QWMYUOQ5v8ApejJT58NBz0nW/cAFZAG0OAzRinwD1Vda6qec5h+QnE2E9OXEWjxfNrSRiqvRtqS2PTV8wtEsbw+Npp1/gaZYw+QPWpKy2WRqTQu/ELwj/jBYnPvLUdVYCwU7Nw6nuKZvpD1EEfF6OX5nkvaUVyljgTJk4+JJSyqND2BbAa2xt8qbqvGhyOyjaS2zTaafOCgU7+DTbPDuByBPQ/BWfTwu5OjqOFaL6Sk/kVA2VBsA==
