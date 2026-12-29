@@ -1,6 +1,6 @@
-version=74
-sha256=bec9f30246ba116801ae0dadc8e1b2d372897fe197ea9ef7249608d062e9b18f
-note=Le stade a de vrais jeux, et ils se jouent sur ton bureau ! Cinq épreuves : 1, 2, 3, ronron avec l'aspirateur, la pelote et les ballons, la suite de lumières, la course de haies, et la chasse aux trésors dans le noir, à la lampe.\n\nTrois étoiles à décrocher partout, et tu peux rejouer pour le plaisir.\n\nLes courses se jouent aussi : clique quand le cercle devient vert.\n\nDeux tailles en plus pour des chats minuscules : Puce et Riquiqui.
+version=75
+sha256=7a4af80b1187298f35bb97921e8e66ab1ae83dd509b7718e3902a5f7c2782993
+note=Un menu tout neuf, rangé par ce que tu viens y faire : Chats, Jouer, Affaires, Courrier et Carnet, en bas. Les réglages sont derrière la roue dentée.\n\nClique sur un chat pour ouvrir sa page : votre amitié, sa tenue, sa garde-robe.\n\nLes tours à leur demander sont classés, et les touches s'enfoncent quand tu appuies.\n\nEt les Pesecats ont enfin leur majuscule.
 mot=
 motid=0
-signature=LU7bZGJGRNgPCESf6N9vGyph7L4jx9vPkJJqJjJ7ratf4QXaSUzi5h4sYUfkpHt4c1sQvzX/l8IGNwYx4yXZCZSZl0qfOdNgjieoYOq5XEGIkmssJoWOAhHK95iaFga5nWY7y7upJR9b/anbc5G3hkW20BNCXhBfmPL0TcVe05Aed0SbocnxUZ1GMDX6LlAmVr95C0IRXfWI7xdUPmvLKK5dGULsOR3Az9mdZjTqdYis2vUcPPitvvbXrPH//ecrYfXFUoPyOIqyCQsCgC7HLDt6avBqKTWmb7pu6khGZkHC9F2QcxpVYAAgzcxxUHq3AUsE48AoEGXdCa2mAhi+aQ==
+signature=TotZAxw60RFimi2leYdtaVGgGSTKGMUDMU9GXF/GY9oGEFN0O2N1Q2ElC8lXiVJDdtQTmSobySNTaSHkwT5TCb6qjY+MFwv/Cq8tOC1x4D2THUjVT1OGk8RoB6nVnbzr64urzSrKeKx9++27qKma9fJD3zT8HuDF76ZWsN+Yj5a1rzKcPlmh657ki+6vIUEda3C8ertY6Z5mXS0scSU52QQ0WoY6TSLGwm55u5dlhYFIBBtcORlMkKhgU6lnvRJy+OS88Jb5mhY7h3UAR3L93SjZ/xssxhAAoZtDqA5uYWh/XUMKjNbOWoQI5LIL1sI9t9my0segppeyzHQIfjkYug==
