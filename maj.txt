@@ -1,6 +1,6 @@
-version=86
-sha256=c40b12551994fc6daba56e2f9582ee584116c3c96c168039df24e7fab1e0cf39
-note=La Grande Maison peut déménager ! À partir de 40 pièces, repars au bord de la mer, à la montagne, puis sur la Lune, avec des clés dorées. Elles achètent des niveaux parangon : des bonus qui restent pour toujours.\n\nSaute-souris est aussi entièrement refait : rebondis de souris en souris sans toucher le sol, choisis tes cadeaux, et décolle en fusée.
+version=87
+sha256=bdcfa95fa2aed0fdeb5057585d5a34a3555028495941e3b4ee71f61c7dc55884
+note=Sous quel carton est entièrement refait : suis le carton où ton chat se cache pendant que tout danse, attrape les sardines au vol sans le perdre des yeux, et déclenche la fête aux souris.\n\nIl y a jusqu'à sept cartons, un manège, deux chats à retrouver, des cadeaux à choisir et trois étoiles à décrocher.
 mot=
 motid=0
-signature=e0c3N80zo1u94scOyMGv9JLAkv+ijgHl277fq5wbRV7No1gUkhBn6cBI9sDLE8I554aAIIxikB3iciAfKh0pCXSThZsfnWqUgzAfTGKv+gnCcN6QykSLKK9+gSBjSP2pGg+81kSuPtXVQ7il/iJpcavRX5qKHpuCQlrijpcSIOTheJiX4dWufMxTpaeciwF/PxWVaFOF3zcF9gob0pfVKCDCl7vf0KqXImz8/u5xW4bFEaIGxFYUtK0j8dtfn8MdU0NcY4+ZrLpOisOtiz7zahy+ECABvjAMDhZalzUdBmunNYKQInDPqlU2zYJle4J1KLAeznpUsC/WjODVQ6uBHA==
+signature=a3aTdjsUCZLj4wSKmEyq322mLtj0QNdn+NL8PCklBRpBBiv4a+67SRNvbhGYu2ucwm2YX4w90BEaDhPHjo6OW2rbxBSc5BeObo1tpIM3TvmeWJpMxvma/jasiks9eXP8cAgcNA8KFO5yvr/Fnh4Axwb3j32wdqjJy8CLIaOTgjwTnbmd/Hy+iPXJB5Z3nfIhAU7SlK98ZVtaOfLZ3CZPckb0dzakLJY0uojaGu1EC3hopXvRgQxhFrb6S3KUaR0ykTN3vc8EggRml7W+QAJbyxiS2Qubs3DXZsw1vWlaPunsvQvyEezSLfFrB5+HhKgT6nzTd54q1IFTDaFTHaVdjw==
