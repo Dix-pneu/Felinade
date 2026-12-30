@@ -1,6 +1,6 @@
-version=84
-sha256=c0ec9fbf5dc0147206414323b4d9917706dfcdb385074f6ce9c5c6ca25bf25fb
-note=La maison et la cave cachent maintenant 14 trésors qu'on ne trouve nulle part ailleurs : 10 tenues pour tous tes chats, et 4 objets pour la barre des tâches, dont une fusée en carton qui décolle vraiment.\n\nTout est dans l'onglet « Trésors » de la Grande Maison.
+version=86
+sha256=c40b12551994fc6daba56e2f9582ee584116c3c96c168039df24e7fab1e0cf39
+note=La Grande Maison peut déménager ! À partir de 40 pièces, repars au bord de la mer, à la montagne, puis sur la Lune, avec des clés dorées. Elles achètent des niveaux parangon : des bonus qui restent pour toujours.\n\nSaute-souris est aussi entièrement refait : rebondis de souris en souris sans toucher le sol, choisis tes cadeaux, et décolle en fusée.
 mot=
 motid=0
-signature=L2DylhnE7+JIb9mxBv5IBILUb9rxTfIXO7jjWG76uOQ8IUmfcMAuh3InXfmIa+diFGiI07imvnPZg0fvkSvetzYOwN55YSbIwkiht1NShVXwcN7uCVQ9pT6rjBwy+ZmBr6SOGbDf+KGAVlTliF/O9bZEv6ujcoVNnUNGqJKvzBmoWljPFYJ3lKUz+RW9wenancSskmAapVDhC70F/CAxFZK8CMU9VOZGqpnZkfY+IKHGHA/EVmfF+q51FPHjA/ePzuwq5rUvFuhHvzuTBb2b9r7Kyh0OywaA1kuO0+XgeA/fZ8p8IpbHMaGHGUD7NB+IvW8w6km6scWoVKadCqHRrg==
+signature=e0c3N80zo1u94scOyMGv9JLAkv+ijgHl277fq5wbRV7No1gUkhBn6cBI9sDLE8I554aAIIxikB3iciAfKh0pCXSThZsfnWqUgzAfTGKv+gnCcN6QykSLKK9+gSBjSP2pGg+81kSuPtXVQ7il/iJpcavRX5qKHpuCQlrijpcSIOTheJiX4dWufMxTpaeciwF/PxWVaFOF3zcF9gob0pfVKCDCl7vf0KqXImz8/u5xW4bFEaIGxFYUtK0j8dtfn8MdU0NcY4+ZrLpOisOtiz7zahy+ECABvjAMDhZalzUdBmunNYKQInDPqlU2zYJle4J1KLAeznpUsC/WjODVQ6uBHA==
