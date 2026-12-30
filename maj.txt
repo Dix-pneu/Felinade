@@ -1,6 +1,6 @@
-version=83
-sha256=21919770ea143bed9dd97c203be0cf30b925492b473ef023c376858a596436fc
-note=La Grande Maison prend vie : chaque chat a un vrai métier, des surprises arrivent, et on peut décorer. Sous la maison, une cave pleine de cartons à creuser, avec des chats rares cachés dans les grands coffres.\n\nNouveau curseur pour tout rendre transparent au degré que tu veux. Et le programme demande beaucoup moins à ton PC.
+version=84
+sha256=c0ec9fbf5dc0147206414323b4d9917706dfcdb385074f6ce9c5c6ca25bf25fb
+note=La maison et la cave cachent maintenant 14 trésors qu'on ne trouve nulle part ailleurs : 10 tenues pour tous tes chats, et 4 objets pour la barre des tâches, dont une fusée en carton qui décolle vraiment.\n\nTout est dans l'onglet « Trésors » de la Grande Maison.
 mot=
 motid=0
-signature=OrpypLzOJ1p4VlgrBhTntzh/JLFd60cE7GHeu60XzBcMaZLI34g6+i2Hq7k1m0kksEBKolxe2KYhvsCk/Z0AbF0rwbGPXJVg7FcMvcNDgRUAjPB7X4yXAqmh5PL0hvw21NhkWcbQUygfmHbxZhrJ7FtB9qCFy142uLf0eLwlWtA9KRZUHEJKd6Rej+oQ9XB2IXAiDQ8M0vfy1XJj3IWkkAtAvhJp+mv9KL9fbxRQn/d4ab5eg86sOdfCuKRyDNhLabt9u6HUWLzghZlLeosTKFH8+uMqpZcld+ehiXVa7zXDB5eq/dapOlIOU6B20XMzBYOGJxrZYIYpIL9pI9b/jA==
+signature=L2DylhnE7+JIb9mxBv5IBILUb9rxTfIXO7jjWG76uOQ8IUmfcMAuh3InXfmIa+diFGiI07imvnPZg0fvkSvetzYOwN55YSbIwkiht1NShVXwcN7uCVQ9pT6rjBwy+ZmBr6SOGbDf+KGAVlTliF/O9bZEv6ujcoVNnUNGqJKvzBmoWljPFYJ3lKUz+RW9wenancSskmAapVDhC70F/CAxFZK8CMU9VOZGqpnZkfY+IKHGHA/EVmfF+q51FPHjA/ePzuwq5rUvFuhHvzuTBb2b9r7Kyh0OywaA1kuO0+XgeA/fZ8p8IpbHMaGHGUD7NB+IvW8w6km6scWoVKadCqHRrg==
