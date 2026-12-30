@@ -1,6 +1,6 @@
-version=80
-sha256=d7dc1d128b5ce4700afa1527594f2960ab5a405bf7a5a02fcb7ebb396fe9f0c0
-note=Un nouvel aquarium : château, plantes, bulles, et trois poissons qui nagent pour de bon. Les chats les suivent des yeux, et un coup de patte sur la vitre les fait filer.\n\nLe coussin, l'arbre à chat, la fontaine, le griffoir, le robot et le sac à dos ont aussi été redessinés.
+version=81
+sha256=a88cf715fd36c6db8e7cd01ecb56170d717069e38453ab30fb24b3695160b1d6
+note=La Pluie de sardines est refaite : un vrai jeu avec des vagues, une mouette voleuse, des séries, une fièvre dorée, et un cadeau à choisir après chaque vague.\n\nLe deuxième chat choisi joue avec toi et rattrape ce que tu laisses.
 mot=
 motid=0
-signature=a/GWmbnUzqbwDZKIkbwlDIEgS2nsi4Mz3A+U8uEwBG/sFHVI7nSybBiBM1gry02V1jTd6FaFsQuSld+eLnx2BZrQzR1mrd9PK2815ZRN5Z+mDImC39XfnrPlJryc43id1jNGs7dY//CFcUmHi5MAcmQsj9uGyx0ctBC1NWO4/Nqib0PUVz0ZCHeFZa5SDZGY6DJS2LAD9rXTF6AmMyw+CCo99s74Gj6diWkiKSB0Vh8Hzer3HKGkCmSfxgYAC8ilnuyMcoaMAVw1KPsvlt7YGS12jlfIJnR4IpvVA2nInfOQnBJDVp8c0DIUVzaUQk+Eplvxj9A8GEQZlFBqlFVtww==
+signature=ZDfTdyZA3y4KIR6p4jfCHRNLX6O6+E1kyK/2necGgZZC4w0Vj671p8QB44kPUrnwIgMHAA6U3MtOM0iT8YLfTqyY5URCvitxDnVPhrZV3k7DgvDddLWU3/MNjswib5eGIB2WOympKFMAS33OnyNIUX7iCTaRy6O7KWr0RffLNWE6LX2yaUaGvuS21qCzBVbNo+GONgmT+5xQZFw9BX+kDMe7xLSU+goewD1uRaZvn9ClsLwyrV2k45r822uZQmJ4aGLe8MZjWIqClId5TC5ncZizVp9p468sn9NKYhT1iTy9Y/FF/YMGWAsZrl1VMkpTq3eyjJsL9PpjSBhjLkjktQ==
