@@ -1,6 +1,6 @@
-version=82
-sha256=808a34f3b8fe7ef20dd74f91617d7f7d0d1ce4f6ad516d3d1593c93ebc626816
-note=Nouveau : la Grande Maison ! Elle pousse au-dessus de la barre des tâches, tes chats y travaillent et elle continue même quand le PC est éteint. Ouvre-la dans Jouer.\n\nTu peux aussi rendre les chats et les objets transparents, dans les réglages. S'ils te gênent, ils peuvent s'effacer sous la souris.
+version=83
+sha256=21919770ea143bed9dd97c203be0cf30b925492b473ef023c376858a596436fc
+note=La Grande Maison prend vie : chaque chat a un vrai métier, des surprises arrivent, et on peut décorer. Sous la maison, une cave pleine de cartons à creuser, avec des chats rares cachés dans les grands coffres.\n\nNouveau curseur pour tout rendre transparent au degré que tu veux. Et le programme demande beaucoup moins à ton PC.
 mot=
 motid=0
-signature=ZAwMCRyV+PW5t+alK8AubFTjxq754dm66hETop6l5/ERVBdYHS4xQbVGmgVr8b6O3/5PCLYt09Dz4+tHFnfzbpYBE0AOsT25CNNyhXLoomLId9m20/wdmKdQzt7RZWJEaLpEZvN3qoaaO03+sbpCOGwUMe5Cxgrtv0NuFDibFLUHS8tt+sKGtu01Yne4RjTVc9zC+lD0nTM66DMiCAtdMD687+fpXwfFQfa79jQecSV7ARm1EZ+x2aCAm7AigvcDgJleAVrFTJ4pXHNLzhJlH9e6SouqWxcO58v5JzWQgPldhcWGadKU668NUgO6UILLQlntT4s6y/JZCrlGJxbp0g==
+signature=OrpypLzOJ1p4VlgrBhTntzh/JLFd60cE7GHeu60XzBcMaZLI34g6+i2Hq7k1m0kksEBKolxe2KYhvsCk/Z0AbF0rwbGPXJVg7FcMvcNDgRUAjPB7X4yXAqmh5PL0hvw21NhkWcbQUygfmHbxZhrJ7FtB9qCFy142uLf0eLwlWtA9KRZUHEJKd6Rej+oQ9XB2IXAiDQ8M0vfy1XJj3IWkkAtAvhJp+mv9KL9fbxRQn/d4ab5eg86sOdfCuKRyDNhLabt9u6HUWLzghZlLeosTKFH8+uMqpZcld+ehiXVa7zXDB5eq/dapOlIOU6B20XMzBYOGJxrZYIYpIL9pI9b/jA==
