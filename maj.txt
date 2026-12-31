@@ -1,6 +1,6 @@
-version=95
-sha256=683e212306d36b8f9473e4d061787eaa617fb15d80b9ec78f69df9ceaa7419d3
-note=La fête est réparée et mieux expliquée : la corde de la piñata est souple, et « Voir toutes les chances » montre exactement ce qu'il y a dans les cadeaux.\n\nUn souci, une idée ? Réglages, Le programme, « Signaler un bug ».\n\nEt pour les nouveaux joueurs : un petit guide leur apprend le jeu pas à pas. Rien ne change dans ta partie.
+version=96
+sha256=1346bceae943115075f0fe1dd1014b0cea2955d920eebfb7854fbf4bdad121fe
+note=Neuf Vies fait peau neuve ! Chaque choix compte vraiment : six passions, une par caractère, et le jouet que tu gagnes est dans ton sac dès le combat suivant.\n\nPlus de naissance en pleine nuit : à la place, un chat errant peut rejoindre l'équipe. Si vous battez le Roi ensemble, il reste.\n\nChaque caractère et chaque pouvoir a son icône. Passe la souris sur un chat pour lire sa fiche.\n\nLes nuits sont plus corsées. Rien ne change ailleurs.
 mot=
 motid=0
-signature=RWj2IplJrI6Q52Bq/gbs9rP3GlVQeKGBp4D7FUXhfpwZ/IB6y/r0TWLA1ZklVVqYzp4/r2MY92hDCdSkmdPpSol808R+pE5JCZ7dq4U75TmtNjfpRVRar+E3k6+2TPKxrC/fqhFA9upPJG8CzMZl6LsHq+4bCGWQZbg0MI4VjOwojQMcSJ0FomcwN2nf5Ekkyz06tobZSaxfKb16PWjLgkyfl2FLJqZulYZlyEF6LFM6eG/o2WxEWmDYMIP3/oNKCuCHUNzencYck0JCVNUHWmzaoyk3SRHuQPr6pO/+Vk29Ao1XXQNyTagyv3/HBWgNXSCRCgxMTJLHwP52Hz878g==
+signature=AB+ZuQHuuSNDkdoL03IFrPosmGcMYofNgO/fy2czjs5LPvSt3FTmnFnKj+RiR0FGrmhfHTpAD5ShBBJ2l6AF+dHjdynb9ro2U+eV62lCMTk2pQ1ODsaJnYhjsry9Q1g6H1p9OcQTWNP/kpNhG1LRgo/03TFZgJa0OkDeHMtLFLbVvgSWz0bhhPp2UUOmvYCZsRLK/rLjX/L3Rs/riYTryZi6miYrcOlFfPsuAzrEqaVMfHQA98zQY7J2qHB4pOaY1QlpM3KXfz9vQ9j8DHGsut39Vbj66/yuqVQrMUoxlg4nnH0h/NW/iuRWGl08YnQ1O0LE7adftREW0KR05vBjlQ==
