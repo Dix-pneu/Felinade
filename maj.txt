@@ -1,6 +1,6 @@
-version=98
-sha256=18418ddc5a3db1557235597d0f17f2c854729b1dba2c3da0842a1f7757fc7cb8
-note=Neuf Vies se joue maintenant sur un grand plateau ! Cinq quartiers à traverser case par case jusqu'au Roi Aspirateur : à toi de choisir ton chemin.\n\nLa poussière avale le plateau derrière toi, un pas sur deux : impossible de tout visiter.\n\nDes cases surprise, des cadeaux, des boutiques, des portes gardées, et tes chats aident selon leur caractère : un Timide peut éviter un combat, un Curieux voit plus loin.\n\nFête : les cadeaux surprise et la piñata ne donnent plus de Pesecats, seulement des effets et des friandises.
+version=99
+sha256=2947b4c13ff791c2ecb44fd408ee69dec9b8640210aeee7e047e75a56825fa15
+note=Neuf Vies : le plateau est vivant !\n\nÀ chaque pas, tout le quartier bouge avec toi. Des chasseurs te suivent s'ils te voient, des souris s'enfuient avec des capsules, une pie vole ce qui traîne, et le chat errant se promène.\n\nLes capsules sont la monnaie de la nuit : ramasse-les, gagne-les en combat, et dépense-les chez le marchand. Il ne prend plus tes vies.\n\nPanne de courant, averse, coup de vent… il se passe quelque chose tous les quelques pas. Et trois surprises changent ou s'ajoutent.\n\nTous les ennemis et une partie des objets sont redessinés : gros aspirateurs à tuyau, Roi couronné, réveil, spray, carton habité, coussin, trampoline…
 mot=
 motid=0
-signature=FJeI6W8NVtLoUAPtZDl5FytchS+kNIIJc0NLtWK3OwQHlDhh4Estilwki/DNdWMnRltveUPbZk9Y6Q6bgP80+YiknoFaEHLlEvFnSqERFZn+mbkTNDWSfJI1YtgMwtlc7gaGCfIGoLr/IZnjmALqLPd3gBeWEkONSJXZk+g1efLnBa1Hbd6hPHDXYjo2x612Rq0G5qKsL41cZZKNMKmTOjk9AfuTxmb7wodveY0ErSlI4p9J9Rybs67Mj0k4eDMAj1khBlvzfLF1PIuEl1ybhLeVP6ly3r7l9gd4pf5GHE3laZ4JZQs0pZGWcsTElm7yQN/YKE7vDdsNQdgDxC/apg==
+signature=X/UyDzoYHmCJ0nvQ84tJaeuz0BgMwtiSBKOmgw5W8MzfmBN3HT+d6GW0DWIPQm/j27rGHwuzcPtvrTHujPWXeyWlHlRko0xGw3GIRw/+Vcq55vmJIGSRMyND+kSDJT+MkZhAiAjiOOKaNBi+Qsb/KBfC2pkx3xEy0rZHbx0LyVBGkAbSc9+lHCtTDvVnlb9ySs6uoXJnhoVHvgariCALH/7E9cZ+lQzpOhLcmF0T/0RmdBJqJMfaEx8JvBuihRhfJEdekl5cR+CuEkBsOHMyLzHdXjNw4Vn6eGAAD/7reDtgBADaTbMMi75sA7JMM0JfDQ9JO+AKsqUBH4yFmecenA==
