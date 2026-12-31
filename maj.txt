@@ -1,6 +1,6 @@
-version=103
-sha256=03b1c8aca9b954cc46dac6a57a28434da61154d976a4a524515433217a2ddc9d
-note=Neuf Vies : tu peux fermer le jeu quand tu veux, ta nuit t'attend. En relançant, tu la reprends où tu en étais, même au milieu d'un combat.\n\nDes objets et des monstres se découvrent au fil des étapes, même quand tu perds. Le nouveau carnet garde une page par monstre : ce qu'il fait, combien tu en as mis KO, et son point faible.\n\nTes nuits déjà gagnées comptent. S'il te manque un objet que tu avais, il reviendra au fil des nuits.
+version=104
+sha256=dec078e0fca89d4ab3cd52e65acffbff5acee8155e3bca13c2d3a963ba013688
+note=Neuf Vies : chaque monstre a maintenant sa voix quand il arrive, quand il frappe et quand il s'éteint. Dans le carnet, clique sur un monstre déjà croisé pour l'écouter.\n\nPour ceux qui débutent, le premier combat se joue avec un guide, un conseil par tour. On peut le passer.\n\nLa troisième nuit et les suivantes sont moins brutales.
 mot=
 motid=0
-signature=ZsO7QPxAnG44R6d3aar0MnnQ/GNQYbCxRoyK+Qg1ktdCt3BofKI1VnsNSBHoUQiiOcYzl/yRigirhE1B5lo6FJiuBwlUWbZa9ZvgaAErT9JE/GIRBxuUvEmaQrpbA59lspa1c7zYQBro8SHVNhI+EsENs7uVrm/FaamAJfhotDbi9bwOCp0qYPIKWHTMF6CqRX6pLSeraxY+IkaDFUHEjABF6Qmp/hC2SHM+3Nxm4CwkS7A5CV+VDVaVQdYQ6n1HfrW9k3hxq/IWMuL/rpwZJmxHoWoMjxkfOZIYQzBM49t8+RFeQgEZHgtGuKYOkres4vQUv4+v6wdZp9Iv4apB5w==
+signature=S/4dIH7Z+6++CQCsO0X80V66/AlUL5MOmEtwjtPuO+mOPMNJ1UhB99kCMQDor2mXLXI1JFXl8kVBVwbZicW7aLDsbSgrzK4dl2HNoNcEghEoOyDeCp0tVRYIxs8xzRzoJ0ogPUDlfn5lpT80zayeuvqiKZcGeuRbCcfzTn4nhM7LZu1Mnusy+y2PiK8Pqayt1bkLRiEd3O3yuHLnxdyvqM3S5hvaXbh1k+n+42U6FPXcoCt4+m1pArNkj35j2kS5DenyIae3i17NAKzu3h/LHc8VbDFMhcIoKBNSeX525vj5Tj5LZhw7w+Sqbx4OQia9eg5agM2sgMXSyVTO/3u/BQ==
