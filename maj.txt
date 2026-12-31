@@ -1,6 +1,6 @@
-version=96
-sha256=1346bceae943115075f0fe1dd1014b0cea2955d920eebfb7854fbf4bdad121fe
-note=Neuf Vies fait peau neuve ! Chaque choix compte vraiment : six passions, une par caractère, et le jouet que tu gagnes est dans ton sac dès le combat suivant.\n\nPlus de naissance en pleine nuit : à la place, un chat errant peut rejoindre l'équipe. Si vous battez le Roi ensemble, il reste.\n\nChaque caractère et chaque pouvoir a son icône. Passe la souris sur un chat pour lire sa fiche.\n\nLes nuits sont plus corsées. Rien ne change ailleurs.
+version=98
+sha256=18418ddc5a3db1557235597d0f17f2c854729b1dba2c3da0842a1f7757fc7cb8
+note=Neuf Vies se joue maintenant sur un grand plateau ! Cinq quartiers à traverser case par case jusqu'au Roi Aspirateur : à toi de choisir ton chemin.\n\nLa poussière avale le plateau derrière toi, un pas sur deux : impossible de tout visiter.\n\nDes cases surprise, des cadeaux, des boutiques, des portes gardées, et tes chats aident selon leur caractère : un Timide peut éviter un combat, un Curieux voit plus loin.\n\nFête : les cadeaux surprise et la piñata ne donnent plus de Pesecats, seulement des effets et des friandises.
 mot=
 motid=0
-signature=AB+ZuQHuuSNDkdoL03IFrPosmGcMYofNgO/fy2czjs5LPvSt3FTmnFnKj+RiR0FGrmhfHTpAD5ShBBJ2l6AF+dHjdynb9ro2U+eV62lCMTk2pQ1ODsaJnYhjsry9Q1g6H1p9OcQTWNP/kpNhG1LRgo/03TFZgJa0OkDeHMtLFLbVvgSWz0bhhPp2UUOmvYCZsRLK/rLjX/L3Rs/riYTryZi6miYrcOlFfPsuAzrEqaVMfHQA98zQY7J2qHB4pOaY1QlpM3KXfz9vQ9j8DHGsut39Vbj66/yuqVQrMUoxlg4nnH0h/NW/iuRWGl08YnQ1O0LE7adftREW0KR05vBjlQ==
+signature=FJeI6W8NVtLoUAPtZDl5FytchS+kNIIJc0NLtWK3OwQHlDhh4Estilwki/DNdWMnRltveUPbZk9Y6Q6bgP80+YiknoFaEHLlEvFnSqERFZn+mbkTNDWSfJI1YtgMwtlc7gaGCfIGoLr/IZnjmALqLPd3gBeWEkONSJXZk+g1efLnBa1Hbd6hPHDXYjo2x612Rq0G5qKsL41cZZKNMKmTOjk9AfuTxmb7wodveY0ErSlI4p9J9Rybs67Mj0k4eDMAj1khBlvzfLF1PIuEl1ybhLeVP6ly3r7l9gd4pf5GHE3laZ4JZQs0pZGWcsTElm7yQN/YKE7vDdsNQdgDxC/apg==
