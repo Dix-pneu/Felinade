@@ -1,6 +1,6 @@
-version=101
-sha256=60fc0eb15381af218bceb32b53c66fdac46d869769581ddeae9cd96430aee364
-note=Neuf Vies : nouveaux monstres, nouveaux objets, nouveau boss !\n\nLa caisse de transport avale un chat, le grille-pain tire par-dessus tout le monde, le mixeur se défend, le mouton de poussière se coupe en deux. Une nuit sur deux, la Machine à laver attend au bout.\n\nQuatre jouets : laser, arbre à chat, ventilateur et miroir.\n\nTous les ennemis sont redessinés.\n\nCorrigé : un clic juste après le dernier KO pouvait annuler la victoire.
+version=102
+sha256=0774bf74f106dd09bcbe44896ce330b1ad210a57fe4a3f12c7750845dc3482b2
+note=Neuf Vies : les monstres ont leur vraie version 2D. Quand tu joues en 2D, ils sont dessinés à plat, comme tes chats. En 3D, rien ne change.\n\nSi un monstre n'est pas encore prêt, tu vois son ombre au lieu d'une case vide.
 mot=
 motid=0
-signature=Tdyftyxj39pxHONaWV7Uhl/vEPCllWVtDWxqkNW3KL3+chGPnAQdJp5dfRRLNeShZTPqZ9avFCnWPldcIBW4jx5AdfITRzhGZ9kDBSGGc+tX0bvZymWP7l/djZ7UT/Aio6jKxrOu1lVyadfhH7+JtwlYGhCrtHiA0WIkop26aqBcRJ/xk8vvX7ar6kSU9Yy5LmP6J7nqZfXYlD2iMyLpMtrVT+0ZW57TC5uDSfSjilEgH+c1gyiX9GL3YxNTxFLWk6wRKnz9D/W3rHiDuzUp2+VxLjJ0jvitRCKdl4GZRir2nMB9E80P2t+yr7FWu7JUPwOOwtd81VfTywuADaa9MA==
+signature=SqQdDfYc5bWKw/dF5imIgIFXX0zAJmsryspKy0+UR/EyS6zSWIjjVksrxisJOB75AdDIRg2nEtK5UFpdy9CIvhPBWvBU6hw7c3T/Ysit/XsXI5GzbPnt2x4eU6xumtbiJ6tkJ8x6qNQGdcTf4nrn5HlnpFXLXcrhakFvtsmfx9clM747QKzy20pcn+UoQ9h05spzDQeBhyA35l6arUbv49kJ/EBRRND7fAXfCto7DvrKyFRiq/pE4HdzEkzZX74jDbVY8nJf9ViC17mNObQeBznvEInPhv+XeHwgZL8d2eNBsHI1rmkUNHpVJ54HEWmNJ0SEEo0ZguOn9p8mjaqQZQ==
