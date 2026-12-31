@@ -1,6 +1,6 @@
-version=99
-sha256=2947b4c13ff791c2ecb44fd408ee69dec9b8640210aeee7e047e75a56825fa15
-note=Neuf Vies : le plateau est vivant !\n\nÀ chaque pas, tout le quartier bouge avec toi. Des chasseurs te suivent s'ils te voient, des souris s'enfuient avec des capsules, une pie vole ce qui traîne, et le chat errant se promène.\n\nLes capsules sont la monnaie de la nuit : ramasse-les, gagne-les en combat, et dépense-les chez le marchand. Il ne prend plus tes vies.\n\nPanne de courant, averse, coup de vent… il se passe quelque chose tous les quelques pas. Et trois surprises changent ou s'ajoutent.\n\nTous les ennemis et une partie des objets sont redessinés : gros aspirateurs à tuyau, Roi couronné, réveil, spray, carton habité, coussin, trampoline…
+version=100
+sha256=b4a19042a89c57013862f430fef48d257a80ed7adadba243afd09e5af823c96f
+note=Neuf Vies devient plus sombre ! La Poussière noire possède les appareils : yeux rouges qui luisent, contour noir, crasse qui grimpe, fumée et braises. Tes chats, eux, restent tout mignons.\n\nLe programme est aussi plus léger à télécharger.
 mot=
 motid=0
-signature=X/UyDzoYHmCJ0nvQ84tJaeuz0BgMwtiSBKOmgw5W8MzfmBN3HT+d6GW0DWIPQm/j27rGHwuzcPtvrTHujPWXeyWlHlRko0xGw3GIRw/+Vcq55vmJIGSRMyND+kSDJT+MkZhAiAjiOOKaNBi+Qsb/KBfC2pkx3xEy0rZHbx0LyVBGkAbSc9+lHCtTDvVnlb9ySs6uoXJnhoVHvgariCALH/7E9cZ+lQzpOhLcmF0T/0RmdBJqJMfaEx8JvBuihRhfJEdekl5cR+CuEkBsOHMyLzHdXjNw4Vn6eGAAD/7reDtgBADaTbMMi75sA7JMM0JfDQ9JO+AKsqUBH4yFmecenA==
+signature=a26AEXGDOvWaneTUsT8kVc6pBW5KHgiYYrn92px4WiYDN5qTL6LJ7dBldiri4Va5FYnjmBq0Rbm33qfC+6zJVLML8EdwNwvj0FGRMcd9oeiTU1Wbadbn8jeZ9DCgYjf/ZzbL0gK2njDSKUY+BQYoP7G+Qoj1ROrRrOTW3N8jl14zsgrZeW0h670GFdkmU8c9OVZAwAlqyEX05JwtHrYCFKmoYChEA758peILyibvWqcMHMn2jE22UPap7cQ+h3oW7SVO5sRZwWB7PCUyackZVQpomAXXrXSORT4yBP7p4fE3gyihvXbXbCoTj6uYtLYDWGowzz0gU2wE5HiAsdHRkg==
