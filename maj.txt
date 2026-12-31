@@ -1,6 +1,6 @@
-version=102
-sha256=0774bf74f106dd09bcbe44896ce330b1ad210a57fe4a3f12c7750845dc3482b2
-note=Neuf Vies : les monstres ont leur vraie version 2D. Quand tu joues en 2D, ils sont dessinés à plat, comme tes chats. En 3D, rien ne change.\n\nSi un monstre n'est pas encore prêt, tu vois son ombre au lieu d'une case vide.
+version=103
+sha256=03b1c8aca9b954cc46dac6a57a28434da61154d976a4a524515433217a2ddc9d
+note=Neuf Vies : tu peux fermer le jeu quand tu veux, ta nuit t'attend. En relançant, tu la reprends où tu en étais, même au milieu d'un combat.\n\nDes objets et des monstres se découvrent au fil des étapes, même quand tu perds. Le nouveau carnet garde une page par monstre : ce qu'il fait, combien tu en as mis KO, et son point faible.\n\nTes nuits déjà gagnées comptent. S'il te manque un objet que tu avais, il reviendra au fil des nuits.
 mot=
 motid=0
-signature=SqQdDfYc5bWKw/dF5imIgIFXX0zAJmsryspKy0+UR/EyS6zSWIjjVksrxisJOB75AdDIRg2nEtK5UFpdy9CIvhPBWvBU6hw7c3T/Ysit/XsXI5GzbPnt2x4eU6xumtbiJ6tkJ8x6qNQGdcTf4nrn5HlnpFXLXcrhakFvtsmfx9clM747QKzy20pcn+UoQ9h05spzDQeBhyA35l6arUbv49kJ/EBRRND7fAXfCto7DvrKyFRiq/pE4HdzEkzZX74jDbVY8nJf9ViC17mNObQeBznvEInPhv+XeHwgZL8d2eNBsHI1rmkUNHpVJ54HEWmNJ0SEEo0ZguOn9p8mjaqQZQ==
+signature=ZsO7QPxAnG44R6d3aar0MnnQ/GNQYbCxRoyK+Qg1ktdCt3BofKI1VnsNSBHoUQiiOcYzl/yRigirhE1B5lo6FJiuBwlUWbZa9ZvgaAErT9JE/GIRBxuUvEmaQrpbA59lspa1c7zYQBro8SHVNhI+EsENs7uVrm/FaamAJfhotDbi9bwOCp0qYPIKWHTMF6CqRX6pLSeraxY+IkaDFUHEjABF6Qmp/hC2SHM+3Nxm4CwkS7A5CV+VDVaVQdYQ6n1HfrW9k3hxq/IWMuL/rpwZJmxHoWoMjxkfOZIYQzBM49t8+RFeQgEZHgtGuKYOkres4vQUv4+v6wdZp9Iv4apB5w==
