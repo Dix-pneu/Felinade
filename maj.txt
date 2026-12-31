@@ -1,6 +1,6 @@
-version=94
-sha256=5378dde0dce309a8f6c300f6b91dd03d3ff162e2bbd2b7270e1158c3534dfa98
-note=C'est la fête ! Dans Affaires, le nouvel onglet Fête : un bouton pour lancer une minute de chapeaux, de confettis, de danse et de fusées, et une réserve d'objets qui servent une seule fois. Souffle les bougies du gâteau, secoue un cadeau, tape dans la piñata avec tes chats, allume un feu d'artifice.\n\nDedans, des surprises, et très rarement un déguisement de fête à garder.\n\nLaisse le jeu ouvert ce soir : à minuit, compte à rebours et bouquet final. Un cadeau t'attend déjà dans la réserve.
+version=95
+sha256=683e212306d36b8f9473e4d061787eaa617fb15d80b9ec78f69df9ceaa7419d3
+note=La fête est réparée et mieux expliquée : la corde de la piñata est souple, et « Voir toutes les chances » montre exactement ce qu'il y a dans les cadeaux.\n\nUn souci, une idée ? Réglages, Le programme, « Signaler un bug ».\n\nEt pour les nouveaux joueurs : un petit guide leur apprend le jeu pas à pas. Rien ne change dans ta partie.
 mot=
 motid=0
-signature=AKdl73JgpWQ1rPnEzq4A5a7AF3m5UIiZmua67ZwEhJPKqbLaQOyRp8h1X7YW9+bTPuK8stnQX6zsmUXHCyPrb41izeD1k5yPvAJtcAgIS9w0skaguiFcs2RDHvjNa3h4WMb+EacuKthmq7Tp+woez4Y8NECBPAVyQS1HSMgkMVNudxEb7c4LCPS/IY7r2uVJc01BYgoADB9V7baw2pdP7wekP5g9JAr2OIox1O5WDeXADhtBleHDulNdzPMruVt2scoXYqLv8ny1yBTrUX1FENivz7iBNVP1mqygPrC+PKX7Q9BO+cpCthY3srML/19QA/Y0HxHJJexhEtkHPlxORA==
+signature=RWj2IplJrI6Q52Bq/gbs9rP3GlVQeKGBp4D7FUXhfpwZ/IB6y/r0TWLA1ZklVVqYzp4/r2MY92hDCdSkmdPpSol808R+pE5JCZ7dq4U75TmtNjfpRVRar+E3k6+2TPKxrC/fqhFA9upPJG8CzMZl6LsHq+4bCGWQZbg0MI4VjOwojQMcSJ0FomcwN2nf5Ekkyz06tobZSaxfKb16PWjLgkyfl2FLJqZulYZlyEF6LFM6eG/o2WxEWmDYMIP3/oNKCuCHUNzencYck0JCVNUHWmzaoyk3SRHuQPr6pO/+Vk29Ao1XXQNyTagyv3/HBWgNXSCRCgxMTJLHwP52Hz878g==
