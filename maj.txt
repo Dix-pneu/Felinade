@@ -1,6 +1,6 @@
-version=91
-sha256=d52f239a2b27fe47061da6d5024e3b7efa224a6f24b2b900d030f6c657ea6072
+version=92
+sha256=60def9d066c76d30fba2295a41a1bfd3bd2da6b36df5aa8d2571715b9bc88e2c
 note=Nouveau jeu : Neuf Vies ! Forme une équipe de chats et pars pour une nuit d'expédition. On ne commande pas un chat : tu poses un objet, et chacun réagit selon son caractère. Sept étapes, une carte où tu choisis ta route, des améliorations, des chatons qui héritent de leurs parents, et le Roi Aspirateur au bout. Tu le trouves dans Jouer.\n\nC'est une toute première version : dis-nous ce qui cloche.\n\nAussi : la Grande Maison et les jeux réagissent à tout ce que tu fais (pièces qui tombent, feux d'artifice, score qui roule, nouveaux sons).
 mot=
 motid=0
-signature=Sul/eK/slLW/W8iyPjlXbQd/TebdxedKUc8YlVuM7SagBq4ebGVINxQQtkuIDtC7HQ0cTitrMd14PHqeDUA7BrEoUhgHiG5Y2DcDHgMRBn8ejAYkQfOuQ/YUmdrG40KsnKBA1V2T/8iywOQ27Ufhc0D9cFZUXXf0YOh2KiPqr+Fqmyn0hr6Tq1qx0WWCs9ZIq3vsdoMAnOTPfLWbYbFHI/Hv+apnGaNPtjC0uIJN2SaAVh8whZorv7JaKglfZz38x7439btaBurHvpVlQUSlyXiu3kwhRK1Yx5FfWPcROkSsqVOyEILKYQHdQTkEpT0NDVHxpddqsiq7vFYcCxr7UQ==
+signature=VJKo/ZOxZOANCRty5fLP4ohQjA1BmkmZKf+oYVB6Fs6S7nkCd27D8HnsYAnIaMINijeIKsk6qBZLTnU8KBDXMW3hyghZ3hMZo3uBZdhzwf7a1sIz16GB+PPC+hvd43iRANN/HI/HeBb9b60cQR56h5xZL+zknB6B2v+N8+ezgnDyqHzXeqcdKsNP2jMw/XXQSZuxvSEWCiscO/hsf/B7MvxS3HVb0qPzAhxhYZJBtzW6JmizkjFcB5c28DCgFqSUmSezq/D76QsoEySF/7Vmv/9Vwj2PcbYewUCvD96L0PZmjkfEzCauMQEEsg8JUUP9IFQocXTOnFEI37hjM0pdrQ==
