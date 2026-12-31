@@ -1,6 +1,6 @@
-version=100
-sha256=b4a19042a89c57013862f430fef48d257a80ed7adadba243afd09e5af823c96f
-note=Neuf Vies devient plus sombre ! La Poussière noire possède les appareils : yeux rouges qui luisent, contour noir, crasse qui grimpe, fumée et braises. Tes chats, eux, restent tout mignons.\n\nLe programme est aussi plus léger à télécharger.
+version=101
+sha256=60fc0eb15381af218bceb32b53c66fdac46d869769581ddeae9cd96430aee364
+note=Neuf Vies : nouveaux monstres, nouveaux objets, nouveau boss !\n\nLa caisse de transport avale un chat, le grille-pain tire par-dessus tout le monde, le mixeur se défend, le mouton de poussière se coupe en deux. Une nuit sur deux, la Machine à laver attend au bout.\n\nQuatre jouets : laser, arbre à chat, ventilateur et miroir.\n\nTous les ennemis sont redessinés.\n\nCorrigé : un clic juste après le dernier KO pouvait annuler la victoire.
 mot=
 motid=0
-signature=a26AEXGDOvWaneTUsT8kVc6pBW5KHgiYYrn92px4WiYDN5qTL6LJ7dBldiri4Va5FYnjmBq0Rbm33qfC+6zJVLML8EdwNwvj0FGRMcd9oeiTU1Wbadbn8jeZ9DCgYjf/ZzbL0gK2njDSKUY+BQYoP7G+Qoj1ROrRrOTW3N8jl14zsgrZeW0h670GFdkmU8c9OVZAwAlqyEX05JwtHrYCFKmoYChEA758peILyibvWqcMHMn2jE22UPap7cQ+h3oW7SVO5sRZwWB7PCUyackZVQpomAXXrXSORT4yBP7p4fE3gyihvXbXbCoTj6uYtLYDWGowzz0gU2wE5HiAsdHRkg==
+signature=Tdyftyxj39pxHONaWV7Uhl/vEPCllWVtDWxqkNW3KL3+chGPnAQdJp5dfRRLNeShZTPqZ9avFCnWPldcIBW4jx5AdfITRzhGZ9kDBSGGc+tX0bvZymWP7l/djZ7UT/Aio6jKxrOu1lVyadfhH7+JtwlYGhCrtHiA0WIkop26aqBcRJ/xk8vvX7ar6kSU9Yy5LmP6J7nqZfXYlD2iMyLpMtrVT+0ZW57TC5uDSfSjilEgH+c1gyiX9GL3YxNTxFLWk6wRKnz9D/W3rHiDuzUp2+VxLjJ0jvitRCKdl4GZRir2nMB9E80P2t+yr7FWu7JUPwOOwtd81VfTywuADaa9MA==
