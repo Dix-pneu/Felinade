@@ -1,6 +1,6 @@
-version=110
-sha256=c43fe3e3d58c4981cd1be43903ec8c5dea5748a9685e7c27208bf85be8aac632
-note=Dans Neuf Vies, tu peux maintenant prévoir ton coup d'après. L'objet qui va tomber et les monstres qui vont débarquer se montrent en pâle, un tour à l'avance. Et chaque combat a son défi, jamais obligatoire, qui rapporte des capsules : trois KO en un tour, pousser un monstre sur un objet, gagner en huit tours… Quand tu vises, le jeu te dit si ce coup le réussit.
+version=111
+sha256=42a5bf37af50f53a7908d6104d1090b981566b84b0bb6e6a35c4f442649df19c
+note=Dans Neuf Vies, les jouets rares font enfin bouger les chats. Le plus proche grimpe sur la fusée et part avec, mord le câble de la multiprise, déroule le papier bulle ou bondit sur les reflets de la boule disco. Chacun à sa façon : Bouse dort pendant le vol. Et chaque chat adore un deuxième jouet, qui marche encore mieux avec lui : cherche le petit cœur.
 mot=
 motid=0
-signature=L48+1IDzJGtu/TBQgXS66CUb1wS5tcsgfp9Wa+FCRpI7C+7toYlvwAH62NOPp4ifjp1bJqjXBJl62PuuAcl/+97dUplz+B6bAatTsOGHWQZfEve7j7DmyZ6shHkfKYNtJLtxL4PlE898WSGhbk76xGT10Of4dRQRtTBxlYp5njgo7PedKoeLRI3lmnu4zyKbZK7zhccs0zXF7LCnShMLCwfGBG43n7KvwNN+xHhy845KUDuWu4FMOuvCOpAq7CdwANAL+0Lg5vfmcjhCJwzQcgjOzNkhG5xIfdIILjPKuVcm2ljzcKWVZ9jKVA2xi7F5Mk2CtcCGg6QJgTlZfm9+lw==
+signature=hmEvSeB8JkwXWEY5Nfb7OzSOF2H7AenB41Dfc4j0E/Ubsp2VXYlNgXhrbkEUqsev2sTFFdHu6Vk3R0LCL2MXfv5Ksro9DCBOX8c4hlhttL0ha3+ZjiTXmxV+j1QETgm07orOqFmtKAswEwivFMv4HwATkbc2ycM8iaROkt8MayS9ogVvvegVs9Ewn9qAMqzC8vqPTBiGm7ekAvTlvGAYBDL8fnQNEWnOiNAtkMqafNsJrOSvNmzz9Gzyn8C/Z+OS9I1OsUSO6Sm5CJN53m+pMh2DBd+THtZFfez6CQBb/BZkaFiw0LUhodaWJyfONvo0tUar5nUQ2SvKtbiCkVlWRw==
