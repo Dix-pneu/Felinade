@@ -1,6 +1,6 @@
-version=108
-sha256=bcf6716283cafe86a8582f41d870336d9d41b571f22791ec677b8bc84fffd437
-note=Les monstres de Neuf Vies respirent. Chacun a sa boucle quand il attend : le réveil se dandine à chaque seconde, le grille-pain se tasse et rebondit, la caisse s'agite, le mixeur s'emballe. Ils clignent des yeux, dorment pour de vrai, prennent leur élan avant de frapper et s'écrasent un peu quand ils tombent ou se cognent. Ceux de la carte respirent aussi.
+version=109
+sha256=4a4d576f90699ea6220e0084d808f993e7e88ce9f56c1890834ecdaac67aa701
+note=Neuf Vies, plus clair et plus stratégique. Les dominos ne partent plus tout seuls : c'est toi qui pousses un monstre sur un objet pour le déclencher. Avant de jouer, tu vois le résultat : où chaque chat finit, quel monstre tombe KO et qui va prendre un coup. Moins d'objets au sol, moins de chiffres et moins d'étiquettes à l'écran. Un objet posé loin des chats sert d'appât.
 mot=
 motid=0
-signature=ITgIlLZvB4T1fFSECBztR32HnA1hH5D7OrecZcSy/9cw46sGWJGG1Tf8kXPOMDGoOH+oxA2lha4fP1Zpw4J+WFkrfVe5H7DfIJs6mCXqG47Gal4blW//aHce5NI0WxvBV3cMro1jLI0kXFZx+IMs7mbzSahI0D1HKplEZgMQs5u1B0urnlXwCYLr7JFGJXIYHSLDswy2AvCS346/4JVWRrcl+RZPhjLq/8DnTGZFI2Jp5whqfxrtTcbXDjAyWePAJVBEjk/mj9QqPsRSeeFITdTQT06xsppEryvP2gQViARCpuXBA9XNY6YhdOMRIQPDQksCA2pNE6ved+3/t2I4Uw==
+signature=OEDe0ovQctTEZ/TWe+a5zLpxNLRkAlRhrBrsXxlLy5HmUoif0B8YKis/+XHclV1OrR2lbq1qWn2JrwQTxjsvoROmgKiKAeVtHCqaNEkxLEewRRMTzpqVvHA32nDUvg4M1Ijh2TN3UpG34d0SpjaQzAZFrZR671qrvfS2v+7Kxap3cCeYFaCElx5vMFO0W6kc4AVimEWCuu06HtnOWijlskBWJEeqOyGylMYsOx3ak5SKKct7ljl33K8g/IdSoWiuIpZLGhTKGXC5suHtKV4/iRxxbKOf+sV3scPDz4slDuNwiBkhWVASQ0e40z4VqA2rp1nH8+PxEk7aCxxZbdJ3kA==
