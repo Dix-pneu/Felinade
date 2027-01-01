@@ -1,6 +1,6 @@
-version=109
-sha256=4a4d576f90699ea6220e0084d808f993e7e88ce9f56c1890834ecdaac67aa701
-note=Neuf Vies, plus clair et plus stratégique. Les dominos ne partent plus tout seuls : c'est toi qui pousses un monstre sur un objet pour le déclencher. Avant de jouer, tu vois le résultat : où chaque chat finit, quel monstre tombe KO et qui va prendre un coup. Moins d'objets au sol, moins de chiffres et moins d'étiquettes à l'écran. Un objet posé loin des chats sert d'appât.
+version=110
+sha256=c43fe3e3d58c4981cd1be43903ec8c5dea5748a9685e7c27208bf85be8aac632
+note=Dans Neuf Vies, tu peux maintenant prévoir ton coup d'après. L'objet qui va tomber et les monstres qui vont débarquer se montrent en pâle, un tour à l'avance. Et chaque combat a son défi, jamais obligatoire, qui rapporte des capsules : trois KO en un tour, pousser un monstre sur un objet, gagner en huit tours… Quand tu vises, le jeu te dit si ce coup le réussit.
 mot=
 motid=0
-signature=OEDe0ovQctTEZ/TWe+a5zLpxNLRkAlRhrBrsXxlLy5HmUoif0B8YKis/+XHclV1OrR2lbq1qWn2JrwQTxjsvoROmgKiKAeVtHCqaNEkxLEewRRMTzpqVvHA32nDUvg4M1Ijh2TN3UpG34d0SpjaQzAZFrZR671qrvfS2v+7Kxap3cCeYFaCElx5vMFO0W6kc4AVimEWCuu06HtnOWijlskBWJEeqOyGylMYsOx3ak5SKKct7ljl33K8g/IdSoWiuIpZLGhTKGXC5suHtKV4/iRxxbKOf+sV3scPDz4slDuNwiBkhWVASQ0e40z4VqA2rp1nH8+PxEk7aCxxZbdJ3kA==
+signature=L48+1IDzJGtu/TBQgXS66CUb1wS5tcsgfp9Wa+FCRpI7C+7toYlvwAH62NOPp4ifjp1bJqjXBJl62PuuAcl/+97dUplz+B6bAatTsOGHWQZfEve7j7DmyZ6shHkfKYNtJLtxL4PlE898WSGhbk76xGT10Of4dRQRtTBxlYp5njgo7PedKoeLRI3lmnu4zyKbZK7zhccs0zXF7LCnShMLCwfGBG43n7KvwNN+xHhy845KUDuWu4FMOuvCOpAq7CdwANAL+0Lg5vfmcjhCJwzQcgjOzNkhG5xIfdIILjPKuVcm2ljzcKWVZ9jKVA2xi7F5Mk2CtcCGg6QJgTlZfm9+lw==
