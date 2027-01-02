@@ -1,6 +1,6 @@
-version=111
-sha256=42a5bf37af50f53a7908d6104d1090b981566b84b0bb6e6a35c4f442649df19c
-note=Dans Neuf Vies, les jouets rares font enfin bouger les chats. Le plus proche grimpe sur la fusée et part avec, mord le câble de la multiprise, déroule le papier bulle ou bondit sur les reflets de la boule disco. Chacun à sa façon : Bouse dort pendant le vol. Et chaque chat adore un deuxième jouet, qui marche encore mieux avec lui : cherche le petit cœur.
+version=112
+sha256=048a592ec5b032d9d0930c1dcdb2ebb96c7a01d979bc2f56f615bf9ffb77cd87
+note=Les combats de Neuf Vies changent : chacun son camp. Les chats restent à gauche, les monstres à droite. Un chat part taper, puis rentre à sa place. C'est beaucoup plus clair. Chaque coup remplit une jauge : quand elle est pleine, clique sur un chat pour sa Grosse Bêtise, différente selon son caractère. Avec « Psst », un autre chat passe devant. Et les monstres KO s'envolent. Une nuit déjà commencée continue avec les nouvelles règles.
 mot=
 motid=0
-signature=hmEvSeB8JkwXWEY5Nfb7OzSOF2H7AenB41Dfc4j0E/Ubsp2VXYlNgXhrbkEUqsev2sTFFdHu6Vk3R0LCL2MXfv5Ksro9DCBOX8c4hlhttL0ha3+ZjiTXmxV+j1QETgm07orOqFmtKAswEwivFMv4HwATkbc2ycM8iaROkt8MayS9ogVvvegVs9Ewn9qAMqzC8vqPTBiGm7ekAvTlvGAYBDL8fnQNEWnOiNAtkMqafNsJrOSvNmzz9Gzyn8C/Z+OS9I1OsUSO6Sm5CJN53m+pMh2DBd+THtZFfez6CQBb/BZkaFiw0LUhodaWJyfONvo0tUar5nUQ2SvKtbiCkVlWRw==
+signature=GTxiF89YoM8cEPJv1UcFhOWnca1B7kj5jynKdKTvlCBpw4KvzV7pgaNTzEOJYYVnNf2T1l58vjGqH01MHcWzimtvn4rWyWV7klxq9M3lrS3rsVhSVj7hhhKXMzd6vjhQ2YCiZ2TAabssbJMrqpj+bC2LCQRMyTs/9SK4ujeBJxWcq6RY5irCLBFUoV6p8f+dBNaPZR7X4iD3TnlOh6tIo3qQQeiB0l0RvOl5RqI/tiliLIYUtfoTWGnafwapAVJw9uozcX6mOyvACwzGYP2Gy+bLnINxPp4ewYQCBxxnXuTgy2v0KS7lZm/Ka3lYBT5+Q27XEzZbyG098arZL+iWeg==
