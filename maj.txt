@@ -1,6 +1,6 @@
-version=112
-sha256=048a592ec5b032d9d0930c1dcdb2ebb96c7a01d979bc2f56f615bf9ffb77cd87
-note=Les combats de Neuf Vies changent : chacun son camp. Les chats restent à gauche, les monstres à droite. Un chat part taper, puis rentre à sa place. C'est beaucoup plus clair. Chaque coup remplit une jauge : quand elle est pleine, clique sur un chat pour sa Grosse Bêtise, différente selon son caractère. Avec « Psst », un autre chat passe devant. Et les monstres KO s'envolent. Une nuit déjà commencée continue avec les nouvelles règles.
+version=113
+sha256=da66ff992da4af18e6d1ed83d965fea310c260223d5bfff0aebd2bc8745da75b
+note=Neuf Vies : tu peux maintenant lancer un jouet sur un monstre, même collé au bord. Il y a toujours un chat pour y aller, et un carton sur la tête lui fait perdre son tour. Le menu Jouer est rangé : Neuf Vies en grand, puis La Grande Maison, le Tarot et le stade. Les parties rapides et les tours sont dans Bonus, tout en bas.
 mot=
 motid=0
-signature=GTxiF89YoM8cEPJv1UcFhOWnca1B7kj5jynKdKTvlCBpw4KvzV7pgaNTzEOJYYVnNf2T1l58vjGqH01MHcWzimtvn4rWyWV7klxq9M3lrS3rsVhSVj7hhhKXMzd6vjhQ2YCiZ2TAabssbJMrqpj+bC2LCQRMyTs/9SK4ujeBJxWcq6RY5irCLBFUoV6p8f+dBNaPZR7X4iD3TnlOh6tIo3qQQeiB0l0RvOl5RqI/tiliLIYUtfoTWGnafwapAVJw9uozcX6mOyvACwzGYP2Gy+bLnINxPp4ewYQCBxxnXuTgy2v0KS7lZm/Ka3lYBT5+Q27XEzZbyG098arZL+iWeg==
+signature=Z3lLr36JbvC9elv1HWd1FtdKB8dTltZ1S/CK389iCixOoXMoa+4pxVVXvmMEXb3P0DK0xnfprt70BVOcJG9ihaWCV/HYLC/sdNFsWOzjrTKgBS1BUCnf3oWCeZohFf65WiDUttCd+AKUlXNHpsGjfdbQXgc2qS7TRW1W4F4/vkHOo1AWKZzKFKy3TVbLo0Qei0NwuHIUR4WFqk28Eia+vNTd1woxDDFyTpe4zV88K+xOwIx0oKCujV84jCH0x4NJnRHNnvOpsCjTRJl5XJlB9NO2klqN70IHCgvbz/daT8dWjUqEPjYqb5nEM22L44ZvwQBUEkuFWDGSyIVn06N9yA==
