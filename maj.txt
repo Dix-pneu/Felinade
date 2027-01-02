@@ -1,6 +1,6 @@
-version=113
-sha256=da66ff992da4af18e6d1ed83d965fea310c260223d5bfff0aebd2bc8745da75b
-note=Neuf Vies : tu peux maintenant lancer un jouet sur un monstre, même collé au bord. Il y a toujours un chat pour y aller, et un carton sur la tête lui fait perdre son tour. Le menu Jouer est rangé : Neuf Vies en grand, puis La Grande Maison, le Tarot et le stade. Les parties rapides et les tours sont dans Bonus, tout en bas.
+version=114
+sha256=aeafecccf50602abdbcec8020961259d2178435a81705413d678d66e42340de3
+note=Les mises à jour ne se cherchent plus : une bulle te prévient, et le bouton Installer est sur la première page. Les Réglages sont rangés : la version en haut, puis les sons, la taille et la 3D ou 2D. Le reste est dans Transparence et Plus de réglages.
 mot=
 motid=0
-signature=Z3lLr36JbvC9elv1HWd1FtdKB8dTltZ1S/CK389iCixOoXMoa+4pxVVXvmMEXb3P0DK0xnfprt70BVOcJG9ihaWCV/HYLC/sdNFsWOzjrTKgBS1BUCnf3oWCeZohFf65WiDUttCd+AKUlXNHpsGjfdbQXgc2qS7TRW1W4F4/vkHOo1AWKZzKFKy3TVbLo0Qei0NwuHIUR4WFqk28Eia+vNTd1woxDDFyTpe4zV88K+xOwIx0oKCujV84jCH0x4NJnRHNnvOpsCjTRJl5XJlB9NO2klqN70IHCgvbz/daT8dWjUqEPjYqb5nEM22L44ZvwQBUEkuFWDGSyIVn06N9yA==
+signature=ZIKzM9Icp8XbEGYP+uKfvWu3eX6VZwmZUC5NVHrICcPLZHqq3zbmoifK86ULDQJ1ase2Ok1kXmwmY2hECiaAAbUfB0QNkoZ4f2rVQiDlmqVdy00q6Yo/quEcd4HYS0V+UGj1pafKptNE9IdxwbVydygStI4cof21prk7ey+9i43h4jX9pWcgY/t0ouwf6v/eyFvK5mkKQjfr4Gr67l/wJDUSEZBigpLcmA/Cej/yK6VpSZB5AC4G99I3EC4IkL4VQfyEVhxF2b3nbqObWKmraxmFGCk2uL9NiiMHAVclQ1WH72fIutjf2RPN20YB2EpPkbztxOwdbk5yFZc7RrppbA==
